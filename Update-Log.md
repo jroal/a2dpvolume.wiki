@@ -3,7 +3,7 @@
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
 = 2.12.5 August 27, 2016
-  * Fixed issue 224.
+  * Fixed issue 220, 222, and 224.
 
 = 2.12.4 July 16, 2016
   * Added a check when preferences are reloaded to see if the notification listener is enabled in Android settings if the user also set the preference in A2DP Volume to enable reading notifications.  If not, it will open the Android settings to the screen where you enable notification listeners.
