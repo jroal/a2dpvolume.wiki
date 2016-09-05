@@ -9,3 +9,5 @@ Read this page https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Sett
 See other wiki pages to the right.
 
 Here is a [zip file](https://github.com/jroal/a2dpvolume/files/440618/A2DPVolume.zip) with the apk's of some versions.
+
+Here is version [2.12.6](https://github.com/jroal/a2dpvolume/files/455188/A2DPVolume_2.12.6.zip) which fixes the connect issue but cannot be deployed through the Play store
