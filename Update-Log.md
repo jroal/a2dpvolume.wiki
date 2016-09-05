@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.7 September 5, 2016 (published)
+  * Finally got issue 226 resolved correctly.
+
 = 2.12.6 September 5, 2016 (Not on Play Store!)
   * Worked issue 226.  Made this release as a work around but this cannot be deployed through the Play Store.  It can be side loaded.  The [zip file is here](https://github.com/jroal/a2dpvolume/files/455188/A2DPVolume_2.12.6.zip).  Unzip it and install the apk file.
 
