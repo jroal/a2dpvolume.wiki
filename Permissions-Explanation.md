@@ -83,5 +83,10 @@ Allows the app to deliver its own input events (key presses, etc.) to other apps
 == Notification Access ==
  * This is used by the notification reader feature to access the notifications.  You must enable this in Android settings!  When enabled, A2DP Volume can access all notifications that are posted.  A2DP Volume will only read the notifications from the apps you checked in "Apps for Notifications" settings in A2DP Volume.  It reads the notification data, attempts to find the useful parts, and reads those out over the sound stream you chose.  It does not store or use the notifications for anything else.  It does temporarily store a list of which apps you configured notifications for so it can tell if the received notification is redundant, which happens.  This is done to prevent reading out the same notification over and over.  This record is purged periodically.
 
+With the introduction of Android Marshmallow (6.0) app permissions are handled differently.  You can now deny each permission for an app in the Android settings, apps, and then the app of interest.  A2DP Volume will crash if permissions are not granted.  Make sure all permissions for A2DP Volume are granted in Android app settings.  I will work on a better way to handle this.  Check this by going to [Android settings] -> [Apps] -> [A2DP Volume] -> [Permissions] and you should see the screen below.  Make sure all are selected as shown below.  
+
+![](http://jimroal.com/A2DPScreens/AppPermissions.png)
+
+This app only uses these permissions to support the features of the app.  This app does not send any info out of your device.  
 ----
 If you have any concerns about these permissions you can always browse the actual code and see how they are used.  This project is free, open source, and it has no ads.  Open source means that all the programming is open to view by anyone anytime right here on this website.
