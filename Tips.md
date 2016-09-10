@@ -12,6 +12,8 @@ With the introduction of Android Marshmallow (6.0) app permissions are handled d
 
 ![](http://jimroal.com/A2DPScreens/AppPermissions.png)
 
+This app only uses these permissions to support the features of the app.  This app does not send any info out of your device.  
+
 = Volume does not always adjust =
 
 Some devices will connect, disconnect, reconnect a couple times.  This causes A2DP Volume to engage several times very fast.  In the confusion an adjusted volume can be captured as last used.  I recommend not using the "Automatically remember last used media volume on disconnect" feature in the edit device screen.
