@@ -8,7 +8,7 @@ This Wiki covers a few tips and tricks for using A2DP Volume effectively.  It al
 
 = App crashes =
 
-With the introduction of Android Marshmallow (6.0) app permissions are handled differently.  You can now deny each permission for an app in the Android settings, apps, and then the app of interest.  A2DP Volume will crash if permissions are not granted.  Make sure all permissions for A2DP Volume are granted in Android app settings.  I will work on a better way to handle this.  Check this by going to [Android settings] -> [Apps] -> {A2DP Volume] -> [Permissions] and you should see the screen below.  Make sure all are selected as shown below.  
+With the introduction of Android Marshmallow (6.0) app permissions are handled differently.  You can now deny each permission for an app in the Android settings, apps, and then the app of interest.  A2DP Volume will crash if permissions are not granted.  Make sure all permissions for A2DP Volume are granted in Android app settings.  I will work on a better way to handle this.  Check this by going to [Android settings] -> [Apps] -> [A2DP Volume] -> [Permissions] and you should see the screen below.  Make sure all are selected as shown below.  
 
 ![](http://jimroal.com/A2DPScreens/AppPermissions.png)
 
