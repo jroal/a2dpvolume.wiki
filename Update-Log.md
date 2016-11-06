@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.8 November ?? 2016 (wip)
+  * Added better notification reading support.  Specifically handled Allo too.
+
 = 2.12.7 September 5, 2016 (published)
   * Finally got issue 226 resolved correctly.
 
