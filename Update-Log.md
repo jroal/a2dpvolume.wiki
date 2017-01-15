@@ -3,7 +3,7 @@
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
 = 2.12.9 ?? 2017
-  * Fixed issue 232 where permissions were needed for Android 6.0 and up
+  * Fixed issue 232 where permissions were needed for Android 6.0 and up.  Also fixed this for all other permissions.
   * Fixed issue 230 for showing Bluetooth alias names when available.
 
 = 2.12.8 November ?? 2016 (wip)
