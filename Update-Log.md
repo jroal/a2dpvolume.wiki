@@ -4,19 +4,19 @@ For more details about the changes, see the change list https://github.com/jroal
 
 = 2.12.9 ?? 2017
   * Fixed [issue 232](https://github.com/jroal/a2dpvolume/issues/232) where permissions were needed for Android 6.0 and up.  Also fixed this for all other permissions.
-  * Fixed issue 230 for showing Bluetooth alias names when available.
+  * Fixed [issue 230](https://github.com/jroal/a2dpvolume/issues/230) for showing Bluetooth alias names when available.
 
 = 2.12.8 November ?? 2016 (wip)
   * Added better notification reading support.  Specifically handled Allo too.
 
 = 2.12.7 September 5, 2016 (published)
-  * Finally got issue 226 resolved correctly.
+  * Finally got [issue 226](https://github.com/jroal/a2dpvolume/issues/226) resolved correctly.
 
 = 2.12.6 September 5, 2016 (Not on Play Store!)
   * Worked issue 226.  Made this release as a work around but this cannot be deployed through the Play Store.  It can be side loaded.  The [zip file is here](https://github.com/jroal/a2dpvolume/files/455188/A2DPVolume_2.12.6.zip).  Unzip it and install the apk file.
 
 = 2.12.5 August 27, 2016
-  * Fixed issue 220, 222, and 224.
+  * Fixed [issue 220](https://github.com/jroal/a2dpvolume/issues/220), [222](https://github.com/jroal/a2dpvolume/issues/222), and [224](https://github.com/jroal/a2dpvolume/issues/224).
 
 = 2.12.4 July 16, 2016
   * Added a check when preferences are reloaded to see if the notification listener is enabled in Android settings if the user also set the preference in A2DP Volume to enable reading notifications.  If not, it will open the Android settings to the screen where you enable notification listeners.
@@ -28,7 +28,7 @@ For more details about the changes, see the change list https://github.com/jroal
   * Moved the processing of notifications into a new thread to improve stability.
 
 = 2.12.3 July 1, 2016 (alpha)
-  * Fixed issue 201 (I hope).  I was not able to duplicate this issue but the crash reports told a decent story.  My fix should take care of it.
+  * Fixed [issue 201](https://github.com/jroal/a2dpvolume/issues/201) (I hope).  I was not able to duplicate this issue but the crash reports told a decent story.  My fix should take care of it.
   * Modifications to the new notification reader system.  Still a work in progress though.
 
 = 2.12.1 and 2.12.2 June 13, 2016
