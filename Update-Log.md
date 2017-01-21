@@ -6,7 +6,7 @@ For more details about the changes, see the change list https://github.com/jroal
   * Fixed [issue 232](https://github.com/jroal/a2dpvolume/issues/232) where permissions were needed for Android 6.0 and up.  Also fixed this for all other permissions.
   * Fixed [issue 230](https://github.com/jroal/a2dpvolume/issues/230) for showing Bluetooth alias names when available.
 
-= 2.12.8 November ?? 2016 (wip)
+= 2.12.8 November 6 2016 (published)
   * Added better notification reading support.  Specifically handled Allo too.
 
 = 2.12.7 September 5, 2016 (published)
