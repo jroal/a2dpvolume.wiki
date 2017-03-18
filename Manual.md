@@ -24,7 +24,7 @@ You can also just search Android Market for A2DP Volume
 
 ## Menu Buttons
 
-*    Apps for Accessibility: Opens a dialog to select which apps you would like to have the notifications read for while connected.
+*    Apps for Notifications: Opens a dialog to select which apps you would like to have the notifications read for while connected.
 *    Preferences: Opens the preferences menu to edit preferences.
 *    Delete Data: deleted the device table allowing you to completely rebuild from scratch.
 *    Manage Data: opens a screen with commands for importing and exporting the device data.
@@ -138,13 +138,17 @@ Long press of a device in the list will open a dialog showing details about that
 There is also an A2DP Volume Widget. Place the widget on your home screen. A single click of the widget will show the last captured location of the most recently disconnected device.
 
 
-## Database
+## Database Management (Manage Data from Menu)
 
 There is a utility in the options menu to export the database to the SD card as XML or SQLite database. I found this in an example and decided to implement it. There is an import feature as well. This assumes that you exported earlier and it looks in the export directory defined int he application for the file name also defined by the application. It can only import a SQLite database that was created by the application.
 
 If you just want to start over, you can delete the entire database using the Delete Data in the options menu.
 
 Devices in the list on the main screen can be edited or deleted using a short press on the device name.
+
+### Push BT Names To Android
+
+This feature will push the Bluetooth device names you created in A2DP Volume back to Android Bluetooth settings.  This is useful to keep the names in sync, or to name all your paired devices if you get a new phone.  I implemented this because of a bug in Android 6 that would periodically wipe out all my Bluetooth settings.  Now when I re-paired all my Bluetooth devices, I could restore my custom names with the push of a button.
 
 
 ## Service
