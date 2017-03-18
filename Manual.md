@@ -58,7 +58,7 @@ You can also just search Android Market for A2DP Volume
 *    Delay for reading text message: This is the time delay between notification of a text message (SMS) and the reader actually reading it to you. This is used to handle your phones notification to prevent the text message from being read until your notification is done.
 *    SMS Stream: A stream is a path for the sound to travel. The phone and connected Bluetooth equipment will support various streams. This selection will let you choose which one the text message is read through. Music Stream will use the stereo A2DP stream. Voice Call Stream will use the handsfree speakerphone stream. Alarm Stream will use the path that alarm sounds use. Each phone and Bluetooth device is a bit different. Some of these may not work properly with your devices. You will just have to try each of them to see what works best for your situation. Since 2.9.0 this stream will also be used for reading Google Talk messages.
 *    Volume adjust delay: This is the time in seconds that A2DP Volume will wait after the first Bluetooth profile connects before the volume is adjusted. This is used to prevent volume adjustments prior to the A2DP stream being active.
-*    Automatically remember last used media volume on disconnect: Check this to have A2DP volume capture where you left the media volume while the device was connected to use when the device connects again.
+*    Automatically remember last used media volume on disconnect: Check this to have A2DP volume capture where you left the media volume while the device was connected to use when the device connects again. There have been many problems using this feature!  I recommend NOT using this.  Many complaints have been fixed by turning this off (unchecking it).  Honestly I should just remove it.  
 *    Ramp volume up: You can use this to have the volume ramp up rather than just jumping to the connected setting. The ramp will increment the volume once per second until the selected volume is reached.
 *    Save: after making your changes, you must press this to save your changes. The back key will also save and exit in version 2.8.0 and up. 
 
@@ -70,8 +70,9 @@ The service is automatically started when you launch the application. The button
 
 At this point you have not yet created specific settings for any of your devices for specific features. New Bluetooth devices will be created with the default settings to adjust the media volume to max on Bluetooth connect, and capture your location on Bluetooth disconnect or Car Mode exit.
 
-In order to read notification messages while connected you must enable A2DP Volume in Android notification access settings. To do this open Android settings. Then open sound & notification. Under the advances section open notification access.  You should see A2DP Volume in the list of apps. Click it to open the settings. Now turn it ON with the switch on the top right. More details here: https://code.google.com/p/a2dpvolume/wiki/Accessibility_Settings
-Setting up devices
+In order to read notification messages while connected you must enable A2DP Volume in Android notification access settings. To do this open Android settings. Then open sound & notification. Under the advances section open notification access.  You should see A2DP Volume in the list of apps. Click it to open the settings. Now turn it ON with the switch on the top right. More details here: https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings
+
+## Setting up devices
 
 You must use the standard Android Bluetooth manager to find and pair with devices before using this application. In order to manage device specific settings, click the Find A2DP Devices button. This will look for all bonded (paired) Bluetooth devices, create a new database table, and load your Bluetooth devices into it. Bonded devices are all the devices you have ever paired with and stored. You can click on any device in the list to edit the settings. Click the save button to store your device settings. The back button will exit the device editor without saving your changes.
 
@@ -93,7 +94,7 @@ There are several preferences for the user to set.
 *    Respond to Headset. This will create a Headset device in the device list (after find devices is used) that will react to the Headset (stereo jack) connect and disconnect events, similar to a Bluetooth connect/disconnect event.
 *    Respond to Power Connection. This will create a Power Connection device in the device list (after find devices is used) that will react to the device power connect and disconnect events, similar to a Bluetooth connect/disconnect event. Power connection refers to plugging the device into a power source to charge the battery.
 *    Enable Reading Text Messages. This will enable the text message (SMS) reader feature. This feature will read the text message over the audio stream using Google Text To Speech (TTS) services. You must has a TTS service installed for this to work. There are several TTS applications on the Android Market for free. Pico TTS or eSpeak TTS for instance. When you enable this feature A2DP Volume will test for a TTS service being available and ask you to install one if not. Enabling this feature here just prepares A2DP Volume to read SMS. You must also set up the devices you want this feature to work on individually. For more info on this feature see http://code.google.com/p/a2dpvolume/wiki/Reading_SMS
-*    Enable reading notification messages. This feature allows the app to read out certain messages from the notification bar. You MUST have A2DP Volume enabled in the Android accessibility services for this to work. When a new notification shows up on the notification bar, A2DP Volume will read it out loud. See details below, and here https://code.google.com/p/a2dpvolume/wiki/Accessibility_Settings 
+*    Enable reading notification messages. This feature allows the app to read out certain messages from the notification bar. You MUST have A2DP Volume enabled in the Android accessibility services for this to work. When a new notification shows up on the notification bar, A2DP Volume will read it out loud. See details below, and here https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings 
 
 >If you don't want to use this feature you can uncheck this preference. You do not need to unselect all apps in the "apps for accessibility". Also, you can turn this OFF in Android accessibility settings.
 
@@ -117,7 +118,7 @@ Since this feature utilized the accessibility framework within Android, you must
 
 ### Notification Reading
 
-When a notification comes in, and you have connected to a device (A2DP Volume shows connected) the text that is briefly shown in the notification bar will be read to you. The text that is shown varies by app. For more information and detailed instructions, go here: https://code.google.com/p/a2dpvolume/wiki/Accessibility_Settings
+When a notification comes in, and you have connected to a device (A2DP Volume shows connected) the text that is briefly shown in the notification bar will be read to you. The text that is shown varies by app. For more information and detailed instructions, go here: https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings
 
 It is up to the apps to determine what they put in notifications. Hangouts for instance will put the text of the first unread message in the notification but subsequent messages from that sender will get rolled up into the sender name and the number of unread messages. For instance, the first unread message might say "Joe Smith: hi". The next message Joe sends will be shown as "Joe Smith: 2 new messages". Skype will put the text of every message in the notification.
 
