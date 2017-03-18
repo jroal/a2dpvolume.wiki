@@ -140,11 +140,11 @@ There is also an A2DP Volume Widget. Place the widget on your home screen. A sin
 
 ## Database Management (Manage Data from Menu)
 
-There is a utility in the options menu to export the database to the SD card as XML or SQLite database. I found this in an example and decided to implement it. There is an import feature as well. This assumes that you exported earlier and it looks in the export directory defined int he application for the file name also defined by the application. It can only import a SQLite database that was created by the application.
+There is a utility in the options menu to export the database to the SD card as XML or SQLite database. I found this in an example and decided to implement it. There is an import feature as well. This assumes that you exported earlier and it looks in the export directory defined in the application for the file name also defined by the application. It can only import a SQLite database that was created by the application.
 
 If you just want to start over, you can delete the entire database using the Delete Data in the options menu.
 
-Devices in the list on the main screen can be edited or deleted using a short press on the device name.
+Individual Devices in the list on the main screen can be edited or deleted using a short press on the device name.
 
 ### Push BT Names To Android
 
