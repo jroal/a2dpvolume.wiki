@@ -191,5 +191,4 @@ The widget can be used as a shortcut to view the last stored location. In order 
 
 *    If you have your Bluetooth disabled and a device connects that is using the feature to force connect a Bluetooth device, the Bluetooth will automatically be enabled to allow the connection. When the first device disconnects, the Bluetooth will be returned to the state it was before connection. A use case for this is when you have a physical car dock and you force connect a Bluetooth A2DP receiver. When you put your phone in the car dock your Bluetooth will auto-enable to allow the force connect. When you remove your phone from the car dock, Bluetooth will return to disabled. 
 
-Please post all enhancement requests and defect reports to the issue list: http://code.google.com/p/a2dpvolume/issues/list
-
+Please post all enhancement requests and defect reports to the issue list: https://github.com/jroal/a2dpvolume/issues
