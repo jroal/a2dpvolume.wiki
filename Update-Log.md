@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.9.1 March 20 2017
+  * Still working on the Android 6 permissions.  I made it better but it still does not feel right.  This app is a utility that the user does not spend much time using the UI.  Android 6 permissions are based on a user interactive with the UI.  I need to request all permissions up front.  
+
 = 2.12.9 March 17 2017
   * Fixed [issue 232](https://github.com/jroal/a2dpvolume/issues/232) where permissions were needed for Android 6.0 and up.  Also fixed this for all other permissions.
   * Fixed [issue 230](https://github.com/jroal/a2dpvolume/issues/230) for showing Bluetooth alias names when available.
