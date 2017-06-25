@@ -2,6 +2,8 @@
 
 This page explains how to add localizations to A2DP Volume, or any Android app actually.
 
+This app has no revenue.  This is a free, open source project and the app contains no ads of revenue generating content of any kind.  We will not pay for contributions of any kind but certainly welcome free contributions to the app.  
+
 = Introduction 
 
 Android handles localization of text strings by using localized XML files.  When an Android app is first created, a folder is also created in the `res` folder called values.  The values folder is where the default 'strings.xml' file is created.  This file is basically a 2-column table.  The first column is for the variable name and the second column has the string associated with that name.  Anytime the app refers to that variable, the string will be inserted in its place.  Here is an example of one row from the XML:
