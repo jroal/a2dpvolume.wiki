@@ -8,5 +8,7 @@ Read this page https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Sett
 
 See other wiki pages to the right.
 
+Note:  If the app crashes this can be due to insufficient permissions.  In Android 6.0 and up app permissions are very complex.  If you deny this app permissions it may crash.  Check your permissions in Android settings -> apps -> A2DP Volume -> permissions.  Make sure all are selected.  For more explanation of this apps permissions, see this wiki: https://github.com/jroal/a2dpvolume/wiki/Permissions-Explanation
+
 Here is a [zip file](https://github.com/jroal/a2dpvolume/files/440618/A2DPVolume.zip) with the apk's of some versions.
 
