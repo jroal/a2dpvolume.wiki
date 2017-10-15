@@ -8,7 +8,7 @@
 ![](http://jimroal.com/A2DPScreens/A2DPVolume8.png)
 ![](http://jimroal.com/A2DPScreens/A2DPVolume9.png)
 
-Older screen shots
+Older screen shots.  These are from old versions of the app on only interesting from a nostalgia perspective.
 
 ![](http://jimroal.com/A2DPScreens/Image1.png)
 ![](http://jimroal.com/A2DPScreens/Image1b.png)
