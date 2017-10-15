@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.9.2 * 2.12.9.3 October 15 2017
+= 2.12.9.2 & 2.12.9.3 October 15 2017
   * Working to fix issues 250, 252, and 253.  Hopefully this does it but I have not been able to duplicate these issues so there is guessing here.  
 
 = 2.12.9.1 March 20 2017
