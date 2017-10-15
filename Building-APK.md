@@ -29,3 +29,5 @@ There is a missing file you need in the app folder called build.gradle.  You wil
     dependencies {
     compile 'com.android.support:support-v4:21.0.3'
     }`
+
+Here is where the file goes: ![image](https://user-images.githubusercontent.com/893554/31584820-f5e048b6-b17b-11e7-94f8-15adf3d76327.png)
