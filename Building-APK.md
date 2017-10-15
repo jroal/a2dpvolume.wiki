@@ -1,4 +1,4 @@
-This project was converted to Android Studio V1.5 and Gradle in version 2.11.13.  The new build system have a different file structure that Eclipse had.  Gradle also is very different than how builds were handled in Eclipse.  
+This project was converted to Android Studio V1.5 and Gradle in version 2.11.13.  It does of course get updated to newer versions from time to time.  The new build system have a different file structure that Eclipse had.  Gradle also is very different than how builds were handled in Eclipse.  
 
 There is a missing file you need in the app folder called build.gradle.  You will need to create this file and set up the versions and dependencies as follows.
 
