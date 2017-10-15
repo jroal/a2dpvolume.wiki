@@ -4,30 +4,44 @@ There is a missing file you need in the app folder called build.gradle.  You wil
 
     apply plugin: 'com.android.application'
     android {
-    signingConfigs {
-    config {
+        signingConfigs {
+            config {
 
-     }
-    }
-    compileSdkVersion 19
-    buildToolsVersion '23.0.2'
-    defaultConfig {
-        applicationId "a2dp.Vol"
-      minSdkVersion 15
-      targetSdkVersion 19
-    }
-    buildTypes {
-
-    }
-    sourceSets {
-        main {
-            manifest.srcFile 'src/main/AndroidManifest.xml'
+            }
         }
+        compileSdkVersion 23
+        buildToolsVersion '25.0.0'
+        defaultConfig {
+            applicationId "a2dp.Vol"
+            minSdkVersion 19
+            targetSdkVersion 23
+            signingConfig signingConfigs.config
+        }
+        buildTypes {
+            debug {
+            }
+            release {
+                signingConfig signingConfigs.config
+                zipAlignEnabled true
+                minifyEnabled false
+            }
+        }
+        sourceSets {
+            main {
+                manifest.srcFile 'src/main/AndroidManifest.xml'
+            }
     }
-    }
+        productFlavors {
+        }
+
+        lintOptions{
+            abortOnError false
+        }
+    }    
 
     dependencies {
-    compile 'com.android.support:support-v4:21.0.3'
-    }`
+        compile 'com.android.support:support-v4:23.1.1'
+        //compile 'com.google.android.gms:play-services-appindexing:9.8.0'
+    }
 
 Here is where the file goes: ![image](https://user-images.githubusercontent.com/893554/31584820-f5e048b6-b17b-11e7-94f8-15adf3d76327.png)
