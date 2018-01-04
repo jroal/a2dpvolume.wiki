@@ -56,6 +56,7 @@ This happens if the device name contains characters that are not legal in file n
   * If the app is upgraded, it will not restart by itself.  The next time you boot the device it will work fine.
 
 = Can I use this app to stream music? =
+
 Bluetooth has many protocols and profiles, the most common profile in cars being HFP (hands free).  Many cars have only HFP and not A2DP.  My 2010 Mercedes is that way for instance.  HFP is only used for voice calls, although with some tricks you can push other streams.  See more details of the various profiles here: https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles
 
 My app does not actually interact with the Bluetooth streams at all so no, it does not convert a music stream into and HFP stream (which is only mono by the way).  There are apps that do this I believe but you won't like the result.  Instead get an A2DP Bluetooth device and ad it to your car.  There are many type available that connect to AUX ports, MMI ports, CD Changer connections, etc.  You can use your cars HFP with another A2DP device at the same time (for different functions of course).  My app is made for this scenario as it is common.  My app will see the HFP device connect and then you can configure my app to force connect the A2DP device when this happens.
