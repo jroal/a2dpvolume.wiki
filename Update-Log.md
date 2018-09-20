@@ -2,8 +2,10 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.9.4 TBD
+= 2.12.9.4 September 20, 2018
   * Working issues 252.  Made fixes to EditDevice to handle case where app got killed in the process and had a null device.
+  * Updated the target version to 27 per Play Store new rules.  
+  * Limited media volume adjustment feature to devices running Android versions less that 27.  This is to prevent the volume from constantly being adjusted since devices with Android 9 have the volume adjustment built into the OS now.
 
 = 2.12.9.2 & 2.12.9.3 October 15 2017
   * Working to fix issues 250, 252, and 253.  Hopefully this does it but I have not been able to duplicate these issues so there is guessing here.  
