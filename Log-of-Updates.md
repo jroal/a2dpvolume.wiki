@@ -4,7 +4,7 @@ For more details about the changes, see the change list https://github.com/jroal
 
 = 2.12.9.5 September 22, 2018 (released to alpha)
 * More work to fix all the issues created by moving the target SDK version to 26 to comply with new Play Store rules.  Also ran lint and cleaned up most of the major issues found such as null pointed exception catchers.  
-* Re-implemented the device specific location in a webview as the older implementation was no longer compatible with the new target SDK of 26. In this new webview there is a floating + button. I intend to make the new button create a home screen shortcut for convenience.  This meant I also had to add another permission to install shortcuts.
+* Re-implemented the device specific location in a webview as the older implementation was no longer compatible with the new target SDK of 26. In this new webview there is a floating + button. I intend to make the new button create a home screen shortcut for convenience.  This meant I also had to add another permission to install shortcuts.  I have not completed the implementation of this button so it does not yet work.  I needed to get this alpha out since 2.12.9.4 was very buggy and sadly I had released it to alpha.
 * Fixed the notifications.  This required a but rebuild as notifications have drastically changed.  Functionality is not much different though.
 
 = 2.12.9.4 September 20, 2018 (alpha release only)
