@@ -5,10 +5,11 @@ For more details about the changes, see the change list https://github.com/jroal
 = 2.12.9.5 September 22, 2018 (released to alpha)
 * More work to fix all the issues created by moving the target SDK version to 26 to comply with new Play Store rules.  Also ran lint and cleaned up most of the major issues found such as null pointed exception catchers.  
 * Re-implemented the device specific location in a webview as the older implementation was no longer compatible with the new target SDK of 26. In this new webview there is a floating + button. I intend to make the new button create a home screen shortcut for convenience.  This meant I also had to add another permission to install shortcuts.
+* Fixed the notifications.  This required a but rebuild as notifications have drastically changed.  Functionality is not much different though.
 
 = 2.12.9.4 September 20, 2018 (alpha release only)
   * Working issues 252.  Made fixes to EditDevice to handle case where app got killed in the process and had a null device.
-  * Updated the target version to 27 per Play Store new rules.  
+  * Updated the target version to 26 per Play Store new rules.  
   * Limited media volume adjustment feature to devices running Android versions less that 27.  This is to prevent the volume from constantly being adjusted since devices with Android 9 have the volume adjustment built into the OS now.
 
 = 2.12.9.2 & 2.12.9.3 October 15 2017
