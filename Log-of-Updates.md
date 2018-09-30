@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.10
+= 2.12.10 September 30, 2018 (release to alpha)
 * fixed outdated icon crash issue.  This has been causing many crashed for several released.
 * Removed floating action bar in device specific location viewer.  Maybe I will get this working later but just removed it for now.
 
