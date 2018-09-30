@@ -4,7 +4,7 @@ For more details about the changes, see the change list https://github.com/jroal
 
 = 2.12.10
 * fixed outdated icon crash issue.  This has been causing many crashed for several released.
-
+* Removed floating action bar in device specific location viewer.  Maybe I will get this working later but just removed it for now.
 
 = 2.12.9.5 September 22, 2018 (released to alpha)
 * More work to fix all the issues created by moving the target SDK version to 26 to comply with new Play Store rules.  Also ran lint and cleaned up most of the major issues found such as null pointed exception catchers.  
