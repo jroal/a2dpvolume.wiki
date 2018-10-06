@@ -12,6 +12,8 @@
 
 ![](http://jimroal.com/A2DPScreens/NotificationConfig.png)
 
+![](http://jimroal.com/A2DPScreens/NotificationAccess.png)
+
 Older screen shots.  These are from old versions of the app on only interesting from a nostalgia perspective.
 
 ![](http://jimroal.com/A2DPScreens/Image1.png)
