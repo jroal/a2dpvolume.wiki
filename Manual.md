@@ -1,6 +1,6 @@
 
 
-#User Manual
+# User Manual
 
 Caution: There are copies of this app being sold or redistributed with ads. Do not use these copies! Make sure you get the real version on the play store by developer JimRoal? (https://play.google.com/store/search?q=JimRoal&c=apps). My software is free, open source, and no ads. I create it for my own use and give it away for free, no strings attached. It is just a hobby for me.
 Using the A2DP Volume app
@@ -10,9 +10,10 @@ Using the A2DP Volume app
 * Follow the instructions when the download complete to install the launch the application
 
 This manual represents the latest version of the A2DP Volume application. If you have an older version, some of the features below may not be supported, or may work differently.
-Installation
 
-Requires Android 4.03 or higher. Version 2.9.8 and below required Android 2.2 and most of those versions are still available on the downloads page. If you have an older device and you go to the Play Store you can still download 2.9.8.
+# Installation
+
+Requires Android 6.0 or higher. Version 2.12.9.2 and other supported back to 4.03.  Version 2.9.8 and below required Android 2.2 and most of those versions are still available on the downloads page. If you have an older device and you go to the Play Store you can still download 2.9.8.
 
 Make sure you set your task killer to ignore this application.
 
@@ -66,7 +67,7 @@ You can also just search Android Market for A2DP Volume
 
 ## Basic use
 
-The service is automatically started when you launch the application. The button text will change to "Stop Service" and a message will pop up saying the service has started (unless you configured the pop-ups off in the preferences). The program is now ready to manage a2dp volume and capture location.
+The service is automatically started when you launch the application. The button text will change to "Stop Service" and a message will pop up saying the service has started (unless you configured the pop-ups off in the preferences). The program is now ready to manage A2DP volume and capture location.
 
 At this point you have not yet created specific settings for any of your devices for specific features. New Bluetooth devices will be created with the default settings to adjust the media volume to max on Bluetooth connect, and capture your location on Bluetooth disconnect or Car Mode exit.
 
@@ -87,7 +88,7 @@ There are several preferences for the user to set.
 
 *    Start at Boot. If you check this box the program will launch the service in the background after the device is done booting up. This way you don't need to remember to start it every time you restart the device. In order for this to work, you must install to the device and not the SD card.
 *    Show Pop-ups. The messages that will not show if you uncheck this include: message when service starts and stops, the countdown timer when the GPS listener is looking for a location, and the message that pops up when your device connects via Bluetooth. Other messages such as errors or no data are still shown.
-*    Notify in Foreground. Actually this does more than just put an icon on the status bar. It also keeps the service running more often by giving it priority as a foreground service. By default this is enabled always and it is recommended you keep it that way. Enabling it ensures the service can perform it's function without being stopped by another application when the device is low on memory. This does not guarantee the service will never get stopped in severe low memory conditions but it makes it far less likely. Some don't like having the icon in the task bar so I made this a preference. However, if you disable it the app may not work sometimes. In 2.11.2 another option was added to show the icon only while connected.
+*    Notify in Foreground. This configuration is going away after version 2.12.10 as Android now has much better ways to manage notifications. Actually this does more than just put an icon on the status bar. It also keeps the service running more often by giving it priority as a foreground service. By default this is enabled always and it is recommended you keep it that way. Enabling it ensures the service can perform it's function without being stopped by another application when the device is low on memory. This does not guarantee the service will never get stopped in severe low memory conditions but it makes it far less likely. Some don't like having the icon in the task bar so I made this a preference. However, if you disable it the app may not work sometimes. In 2.11.2 another option was added to show the icon only while connected.
 *    Use Local File Storage. Checking this box will use the device memory to store the device specific location files. Uncheck it to store these files on the external memory (SD card). The external memory is preferred if you ever want to copy, send, save or do anything else with these files.
 *    Respond to Car Mode. This will create a Car Dock device in the device list (after find devices is used) that will react to the Car Mode connect and disconnect events, similar to a Bluetooth connect/disconnect event.
 *    Respond to Home Dock. This will create a Home Dock device in the device list (after find devices is used) that will react to the Home Dock connect and disconnect events, similar to a Bluetooth connect/disconnect event.
@@ -173,7 +174,7 @@ The widget can be used as a shortcut to view the last stored location. In order 
 
 *    Long press of a Bluetooth device in the list will show a pop-up window of the details of that device. There is also a button for the devices last captured location. 
 
-*    Car Mode is supported in Android 2.2 and higher. This is generally triggered by an application that is preinstalled in your device, but other applications on Android Market will also enter and exit Car Mode. For instance, on the original Droid the application is called "Car Home". 
+*    Car Mode is supported in Android 2.2 and higher. This is generally triggered by an application that is preinstalled in your device, but other applications can also enter and exit Car Mode. For instance, on the original Droid the application is called "Car Home". 
 
 *    Droid 2 Car Dock does not trigger Car Mode for some strange reason. You can get other Car Mode applications in the Android market that do trigger Car Mode. 
 
