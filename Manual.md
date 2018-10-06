@@ -143,6 +143,8 @@ There is also an A2DP Volume Widget. Place the widget on your home screen. A sin
 
 This app will request all permissions when you first open it.  Since it is a utility that is intended to operate without user input it does not make sense to wait until you need a permission to request it.  Later versions of Android have certain permissions requested as they are needed. I could have carefully managed this by scanning through all the user settings and every devices they added, with it's configurations but that would take a bunch of work with no added value.  I chose to keep it simple.  I have permissions explained here: [https://github.com/jroal/a2dpvolume/wiki/Permissions-Explanation](https://github.com/jroal/a2dpvolume/wiki/Permissions-Explanation).  If you block a permission and you are using a feature that requires that permission the app will behave badly or crash.  It is strongly recommended to accept all permissions to prevent that from happening.  This app is open source and does not send any info back to any servers.  The data stays on your device and nothing is shared with anyone or anything.  If these permissions bother you, just uninstall and forget this app.  
 
+![](http://jimroal.com/A2DPScreens/Permissions.png)
+
 ## Database Management (Manage Data from Menu)
 
 There is a utility in the options menu to export the database to the SD card as XML or SQLite database. I found this in an example and decided to implement it. There is an import feature as well. This assumes that you exported earlier and it looks in the export directory defined in the application for the file name also defined by the application. It can only import a SQLite database that was created by the application.
