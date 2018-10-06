@@ -8,6 +8,10 @@
 ![](http://jimroal.com/A2DPScreens/A2DPVolume8.png)
 ![](http://jimroal.com/A2DPScreens/A2DPVolume9.png)
 
+![](http://jimroal.com/A2DPScreens/Permissions.png)
+
+![](http://jimroal.com/A2DPScreens/NotificationConfig.png)
+
 Older screen shots.  These are from old versions of the app on only interesting from a nostalgia perspective.
 
 ![](http://jimroal.com/A2DPScreens/Image1.png)
