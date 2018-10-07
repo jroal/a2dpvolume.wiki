@@ -2,11 +2,15 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.10.2 October xx, 2018 (pending)
+* Added action bar functionality (up arrow) to sub-activities.
+* Fixed several accessibility issues: color problems, layout item sizes, button borders, start/end versus left/right, check box size, etc.  These changes should make the app easier to use. 
+
 = 2.12.10.1 October 5, 2018
 * Added support for Android 8 an up notification channels.  This allows users to configure notification by foreground versus background. A2DP Volume uses foreground notifications when devices are connected and background notifications when devices are disconnected.  
-
+ 
 = 2.12.10 September 30, 2018 (release to alpha)
-* fixed outdated icon crash issue.  This has been causing many crashed for several released.
+* fixed outdated icon crash issue.  This has been causing many crashed for several released. Added checks to esnure only valid icons are used.
 * Removed floating action bar in device specific location viewer.  Maybe I will get this working later but just removed it for now.
 
 = 2.12.9.5 September 22, 2018 (released to alpha)
