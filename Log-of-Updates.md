@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.10.2 October xx, 2018 (pending)
+= 2.12.10.2 October 20, 2018 (released to alpha)
 * Added action bar functionality (up arrow) to sub-activities.
 * Fixed several accessibility issues: color problems, layout item sizes, button borders, start/end versus left/right, check box size, etc.  These changes should make the app easier to use. 
 * Fixed many issues with the message reader including: stream not correct, message not read, Bluetooth stays on-call after message complete when using voice call stream, and more.  See also issue 262.  
