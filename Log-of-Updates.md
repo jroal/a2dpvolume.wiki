@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.10.2
+* Added icon check in notification function to ensure a valid icon is used.
+
 = 2.12.10.3 November 9, 2018 (release to alpha)
 * added French and Japanese translations updates.
 * Added some missing icons.  Recreated launcher icon and car icon (from same original art). Recreated icon folder structure.
