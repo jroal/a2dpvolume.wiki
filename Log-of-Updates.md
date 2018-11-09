@@ -2,6 +2,10 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.10.3 November 9, 2018 (release to alpha)
+* added French and Japanese translations updates.
+* Added some missing icons.  Recreated launcher icon and car icon (from same original art). Recreated icon folder structure.
+ 
 = 2.12.10.2 October 20, 2018 (released to alpha)
 * Added action bar functionality (up arrow) to sub-activities.
 * Fixed several accessibility issues: color problems, layout item sizes, button borders, start/end versus left/right, check box size, etc.  These changes should make the app easier to use. 
