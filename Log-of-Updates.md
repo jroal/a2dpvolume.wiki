@@ -6,6 +6,7 @@ For more details about the changes, see the change list https://github.com/jroal
 * Added icon check in notification function to ensure a valid icon is used.
 * Removed "select homescreen shortcut" from list of start app on connect options.  This did not work and creating a shortcut does so there was no use.
 * Fixed the starter.java to handle changes in Android API 26 that require starting in foreground.  See [Issue 271](https://github.com/jroal/a2dpvolume/issues/271) 
+* Implemented foreground notification in StoreLoc.java for location capturing to ensure it does not get killed by OS in Android 8 and up.  See issue [270](https://github.com/jroal/a2dpvolume/issues/270)
 
 = 2.12.10.3 November 9, 2018 (release to production 11/10 2018)
 * Added French and Japanese translations updates.
