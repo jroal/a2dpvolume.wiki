@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.10.6 
+* Fixed notification to have only one at a time.  I had implemented this initially to have StoreLoc create a different notification ID which resulted in 2 notifications at the same time while capturing location.  Now tyhe app will only show one at a time.
+
 = 2.12.10.5 November 21, 2018 (released to Alpha)
 * Replace TTS Ready toast message with message in notification.  Also added broadcast receiver to service.java so notification updates can be called from other activities and services.  Added this call to storeloc and main.
 * Replace location capture countdown toasts with progress bar in notification.
