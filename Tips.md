@@ -31,6 +31,7 @@ In app version 2.12.10.1 and up when used on Android 8 and up the configuration 
 ![](http://jimroal.com/A2DPScreens/NotificationConfig.png)
 ![](http://jimroal.com/A2DPScreens/NotificationConfig1.png)
 ![](http://jimroal.com/A2DPScreens/NotificationConfig2.png)
+![](http://jimroal.com/A2DPScreens/NotificationConfig3a.png)
 ![](http://jimroal.com/A2DPScreens/NotificationConfig3.png)
 
 = My music won't start playing when commanded from Bluetooth device =
