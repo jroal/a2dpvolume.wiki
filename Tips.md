@@ -16,13 +16,22 @@ This app only uses these permissions to support the features of the app.  This a
 
 = Volume does not always adjust =
 
-Some devices will connect, disconnect, reconnect a couple times.  This causes A2DP Volume to engage several times very fast.  In the confusion an adjusted volume can be captured as last used.  I recommend not using the "Automatically remember last used media volume on disconnect" feature in the edit device screen.
+Some devices will connect, disconnect, reconnect a couple times.  This causes A2DP Volume to engage several times very fast.  In the confusion an adjusted volume can be captured as last used.  I recommend not using the "Automatically remember last used media volume on disconnect" feature in the edit device screen. Note: Android 9 and up has the per device volume control in the OS so it has been removed from A2DP Volume on Android 9 and up devices.
 
 ![](http://jimroal.com/A2DPScreens/EditDevice1.png)
 
 If the problem persists, try increasing the delay time between device connecting and volume adjusting up.  I find 12s or so to give consistent results but it really depends on your mobile device and the Bluetooth device.  Results vary. 
 
 Another issue is a volume warning message on some devices.  My Motorola devices do this.  One time after boot when you try to adjust media volume up an audio warning message blocks the adjustment until you acknowledge it.  Very annoying.  I have not found a way around this other than to not reboot.  Luckily my MAXX goes for months without needing a reboot.  You might also try this: http://www.dvorak.org/blog/2014/06/09/how-to-disable-android-high-volume-warning-nannyware/
+
+= Change notification configuration to your liking =
+
+In app version 2.12.10.1 and up when used on Android 8 and up the configuration of the notifications are handled in the OS so the "use notification icon" setting no longer does anything. Instead of that setting, just use the configuration provided by the OS to manage the notifications as you want.  When A2DP Volume has an active notification, slide slowly to the right until the gear icon is shown.  Then click on that gear to configure the notifications. 
+
+![](http://jimroal.com/A2DPScreens/NotificationConfig.png)
+![](http://jimroal.com/A2DPScreens/NotificationConfig1.png)
+![](http://jimroal.com/A2DPScreens/NotificationConfig2.png)
+![](http://jimroal.com/A2DPScreens/NotificationConfig3.png)
 
 = My music won't start playing when commanded from Bluetooth device =
 
