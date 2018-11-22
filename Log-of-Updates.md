@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.10.5 
+= 2.12.10.5 November 21, 2018 (released to Alpha)
 * Replace TTS Ready toast message with message in notification.  Also added broadcast receiver to service.java so notification updates can be called from other activities and services.  Added this call to storeloc and main.
 * Replace location capture countdown toasts with progress bar in notification.
 * Use NotificationManagerCompat in all Android versions.  Had previously mixed with NotificationManager.
