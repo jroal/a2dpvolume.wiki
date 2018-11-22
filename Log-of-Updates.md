@@ -6,6 +6,10 @@ For more details about the changes, see the change list https://github.com/jroal
 * Replace TTS Ready toast message with message in notification.  Also added broadcast receiver to service.java so notification updates can be called from other activities and services.  Added this call to storeloc and main.
 * Replace location capture countdown toasts with progress bar in notification.
 * Use NotificationManagerCompat in all Android versions.  Had previously mixed with NotificationManager.
+* Implement multiple device support in notification to show multiple connected devices
+* Remove Danish and Greek strings because too many were not translated and cannot find translator.
+* Fixed StorLoc to ensure only one instance can run at any time.  This can cause a location to not be captured if a second device disconnects while the location of the first disconnected device is still being captured.  
+* Handled the use case where the location is being captured by another app so listeners tdo not trigger an update in A2DP volume so the location data was not stored for the widget or the button.  See [issue 270](https://github.com/jroal/a2dpvolume/issues/270) for details.
 
 = 2.12.10.4 November 20, 2018
 * Added icon check in notification function to ensure a valid icon is used.
