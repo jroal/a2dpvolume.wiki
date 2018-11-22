@@ -12,7 +12,8 @@ For more details about the changes, see the change list https://github.com/jroal
 * Implement multiple device support in notification to show multiple connected devices
 * Remove Danish and Greek strings because too many were not translated and cannot find translator.
 * Fixed StorLoc to ensure only one instance can run at any time.  This can cause a location to not be captured if a second device disconnects while the location of the first disconnected device is still being captured.  
-* Handled the use case where the location is being captured by another app so listeners tdo not trigger an update in A2DP volume so the location data was not stored for the widget or the button.  See [issue 270](https://github.com/jroal/a2dpvolume/issues/270) for details.
+* Handled the use case where the location is being captured by another app so listeners to not trigger an update in A2DP volume so the location data was not stored for the widget or the button.  See [issue 270](https://github.com/jroal/a2dpvolume/issues/270) for details.
+* Removed shutting down the text to speech engine when Bluetooth is turned OFF.  If you were using this app to read out messages for a non-Bluetooth device (such as Car Mode) and you switched Bluetooth OFF after enterning Car Mode the TTS engine was shut down.
 
 = 2.12.10.4 November 20, 2018
 * Added icon check in notification function to ensure a valid icon is used.
