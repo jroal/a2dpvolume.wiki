@@ -12,3 +12,5 @@ Note:  If the app crashes this can be due to insufficient permissions.  In Andro
 
 Here is a [zip file](https://github.com/jroal/a2dpvolume/files/440618/A2DPVolume.zip) and a [shared drive](https://1drv.ms/f/s!AgUbpiol3wYLux6pg4EQ-ee8sGci) with the apk's of some versions.
 
+Use this link to opt in to become a beta tester [Beta tester op-in](https://play.google.com/apps/testing/a2dp.Vol)
+
