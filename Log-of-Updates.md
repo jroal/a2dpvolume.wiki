@@ -2,7 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.10.6 
+= 2.12.10.7
+
+= 2.12.10.6 November 30, 2018
 * Fixed notification to have only one at a time.  I had implemented this initially to have StoreLoc create a different notification ID which resulted in 2 notifications at the same time while capturing location.  Now tyhe app will only show one at a time.
 * Fixed issue where old volume were captured inappropriately setting them to an already adjusted volume. Added a check to make sure nothing had already adjusted the volume prior to storing the old volume.
 * Fixed issue where null could be returned for the device name when storing location causing StorLok service to crash.
