@@ -3,6 +3,7 @@
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
 = 2.12.10.7
+* Removed SMS reading features and related permissions.  This was done to comply with new Play Store policy. This removed permissions for RECEIVE_SMS, READ_CONTACTS, AND GET_ACCOUNTS. Note: The notification reader is still there.  SMS messages can still be read using the notification reader feature.  Just add your SMS app to the apps for reading notifications.  
 
 = 2.12.10.6 November 30, 2018
 * Fixed notification to have only one at a time.  I had implemented this initially to have StoreLoc create a different notification ID which resulted in 2 notifications at the same time while capturing location.  Now tyhe app will only show one at a time.
