@@ -5,7 +5,8 @@ For more details about the changes, see the change list https://github.com/jroal
 = 2.12.11.1
 * renamed the setting per device from "enable reading text messages" to "enable reading notification messages" to better align with actual functionality
 * Fixed issue where Android Messages notifications were read twice.
-
+* Fixed issue #273 which prevented old volume from being captured except at app start.
+* Added updates to Russian strings.
 
 = 2.12.11 December 23. 2018
 * Removed SMS reading features and related permissions.  This was done to comply with new Play Store policy. This removed permissions for RECEIVE_SMS, READ_CONTACTS, AND GET_ACCOUNTS. Note: The notification reader is still there.  SMS messages can still be read using the notification reader feature.  Just add your SMS app to the apps for reading notifications.  
