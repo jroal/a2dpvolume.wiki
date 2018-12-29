@@ -55,7 +55,7 @@ Allows an application to have itself started as soon as the system has finished 
   * This is used for the automatic start at boot feature, if enabled.
 
 = Your personal information =
-== read contact data ==
+== read contact data (removed in 2.12.11) ==
 Allows an application to read all of the contact (address) data stored on your device. Malicious applications can use this to send your data to other people.
   * This is used for the SMS reading feature.  When you receive an SMS and you have the read SMS feature enabled in A2DP Volume it will look up the name of the sender using the phone number they texted you with.  Added in version 2.3.10.
 
@@ -74,7 +74,7 @@ Allows the app to deliver its own input events (key presses, etc.) to other apps
 == Google Talk ==
  * Several permissions were needed to read Google Talk messages since version 2.9.0 when that feature was implemented.
 
-== SMS ==
+== SMS (removed in 2.12.11) ==
  * There are some permissions needed for reading SMS (text) messages for the integration of the SMS reader feature.
 
 == Accessibility Service ==
