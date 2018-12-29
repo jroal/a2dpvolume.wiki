@@ -2,16 +2,19 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.11.1
+= 2.12.11.2
+* Fixed issue where the volume was set back to old volume when 2 devices were connected but only 1 had disconnected.  It now waits until the last device disconnects before setting volumes back to old volume.
+
+= 2.12.11.1 December 29, 2018 Play Store Beta
 * renamed the setting per device from "enable reading text messages" to "enable reading notification messages" to better align with actual functionality
 * Fixed issue where Android Messages notifications were read twice.
 * Fixed issue #273 which prevented old volume from being captured except at app start.
 * Added updates to Russian strings.
 
-= 2.12.11 December 23. 2018
+= 2.12.11 December 23. 2018 Play Store beta
 * Removed SMS reading features and related permissions.  This was done to comply with new Play Store policy. This removed permissions for RECEIVE_SMS, READ_CONTACTS, AND GET_ACCOUNTS. Note: The notification reader is still there.  SMS messages can still be read using the notification reader feature.  Just add your SMS app to the apps for reading notifications.  
 
-= 2.12.10.6 November 30, 2018
+= 2.12.10.6 November 30, 2018 Play Store released
 * Fixed notification to have only one at a time.  I had implemented this initially to have StoreLoc create a different notification ID which resulted in 2 notifications at the same time while capturing location.  Now tyhe app will only show one at a time.
 * Fixed issue where old volume were captured inappropriately setting them to an already adjusted volume. Added a check to make sure nothing had already adjusted the volume prior to storing the old volume.
 * Fixed issue where null could be returned for the device name when storing location causing StorLok service to crash.
