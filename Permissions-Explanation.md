@@ -84,7 +84,7 @@ Allows an application to read all of the contact (address) data stored on your d
 ## read phone state and identity 
 
 Allows the application to access the phone features of the device. An application with this permission can determine the phone number and serial number of this phone, whether a call is active, the number that call is connected to and the like.
-  * This is used to tell if you are currently in a phone call.  If a phone call is active, text message reading is suspended until the call has ended.
+  * This is used to tell if you are currently in a phone call.  If a phone call is active, message reading is suspended until the call has ended.
 
 # Default 
 
