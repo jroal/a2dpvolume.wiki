@@ -2,8 +2,10 @@
 
 This app does not keep any contact, message, SMS, etc information nor does it send anything off of your device.  The permissions are all required to support the features of the app, most of which were requested by users to begin with.  The app is completely open source so you can browse the code to confirm that there is no misuse of your data. Another way to confirm is to look at data usage in Android settings.  This app does not send any information off the device.  
 
-= Your location =
-== Coarse (network-based) location ==
+# Your location 
+
+## Coarse (network-based) location 
+
 Access coarse location sources such as the cellular network database to determine an approximate device location, where available. Malicious applications can use this to determine approximately where you are.
   * This is needed during the location capture when disconnecting.  It is only used for the timeout period that you configure in A2DP Volume preferences.
 
