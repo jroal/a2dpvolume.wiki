@@ -95,7 +95,7 @@ Allows the app to deliver its own input events (key presses, etc.) to other apps
 
 # Other 
 
-## Google Talk Removed around 2.11.0
+## Google Talk (Removed around 2.11.0)
 
  * Several permissions were needed to read Google Talk messages since version 2.9.0 when that feature was implemented.
 
