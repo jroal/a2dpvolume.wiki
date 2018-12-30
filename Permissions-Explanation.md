@@ -7,6 +7,9 @@ Here is the app manifest file that declares the app permissions:
 
 # Your location 
 
+
+Here is the class that uses the location permissions:
+[https://github.com/jroal/a2dpvolume/blob/master/app/src/main/java/a2dp/Vol/StoreLoc.java](https://github.com/jroal/a2dpvolume/blob/master/app/src/main/java/a2dp/Vol/StoreLoc.java)
 ## Coarse (network-based) location 
 
 Access coarse location sources such as the cellular network database to determine an approximate device location, where available. Malicious applications can use this to determine approximately where you are.
