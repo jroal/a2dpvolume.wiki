@@ -2,6 +2,9 @@
 
 This app does not keep any contact, message, SMS, etc information nor does it send anything off of your device.  The permissions are all required to support the features of the app, most of which were requested by users to begin with.  The app is completely open source so you can browse the code to confirm that there is no misuse of your data. Another way to confirm is to look at data usage in Android settings.  This app does not send any information off the device.  
 
+Here is the app manifest file that declares the app permissions:
+[https://github.com/jroal/a2dpvolume/blob/master/app/src/main/AndroidManifest.xml](https://github.com/jroal/a2dpvolume/blob/master/app/src/main/AndroidManifest.xml)
+
 # Your location 
 
 ## Coarse (network-based) location 
