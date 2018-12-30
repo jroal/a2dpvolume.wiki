@@ -122,6 +122,10 @@ Allows the app to deliver its own input events (key presses, etc.) to other apps
 
 With the introduction of Android Marshmallow (6.0) app permissions are handled differently.  You can now deny each permission for an app in the Android settings, apps, and then the app of interest.  A2DP Volume will crash if permissions are not granted.  Make sure all permissions for A2DP Volume are granted in Android app settings.  I will work on a better way to handle this.  Check this by going to [Android settings] -> [Apps] -> [A2DP Volume] -> [Permissions] and you should see the screen below.  Make sure all are selected as shown below.  
 
+## Broadcast Sticky
+
+This is used by the service to tell Android that this service is meant to be on-going.  Since this app needs to be active to listen for deice connect/disconnect, it needs to keep the background service active.  Since Android version 6, it must have an active notification as well.  You may also see Android report that this app is running in the background.  The app will simply not work without this.  
+
 This app only uses these permissions to support the features of the app.  This app does not send any info out of your device.  
 ----
 If you have any concerns about these permissions you can always browse the actual code and see how they are used.  This project is free, open source, and it has no ads.  Open source means that all the programming is open to view by anyone anytime right here on this website.
