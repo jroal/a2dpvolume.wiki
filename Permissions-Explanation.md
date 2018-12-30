@@ -19,6 +19,12 @@ Access coarse location sources such as the cellular network database to determin
 Access fine location sources such as the Global Positioning System on the device, where available. Malicious applications can use this to determine where you are, and may consume additional battery power.
   * This is needed during the location capture when disconnecting.  It is only used for the timeout period that you configure in A2DP Volume preferences.
 
+## Access extra location provider commands 
+
+Access extra location provider commands. Malicious applications could use this to interfere with the operation of the GPS or other location sources.
+  * This is used to populate the device specific location data that is stored on device disconnect.
+
+
 # Your messages 
 
 ## Receive SMS (removed in 2.12.11) 
@@ -51,13 +57,6 @@ Allows an application to connect to and disconnect from Wi-Fi access points, and
 
 Allows an application to configure the local Bluetooth device, and to discover and pair with remote devices.
   * This is needed for the automatic Bluetooth connect feature, and to listen for Bluetooth device connections.  It is also used to read details about Bluetooth devices such as the MAC address, which is used to uniquely identify each device for storage and retrieval of the settings you select in A2DP Volume.
-
-# Your location 
-
-## Access extra location provider commands 
-
-Access extra location provider commands. Malicious applications could use this to interfere with the operation of the GPS or other location sources.
-  * This is used to populate the device specific location data that is stored on device disconnect.
 
 # Network communication 
 
