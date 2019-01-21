@@ -5,6 +5,7 @@ For more details about the changes, see the change list https://github.com/jroal
 = 2.12.11.2
 * Fixed issue where the volume was set back to old volume when 2 devices were connected but only 1 had disconnected.  It now waits until the last device disconnects before setting volumes back to old volume.
 * Fix numerous issues with the custom intent maker.
+* Removed Pandora integration.  This had not really worked in a very long time anyway.
 
 = 2.12.11.1 December 29, 2018 Play Store Beta
 * renamed the setting per device from "enable reading text messages" to "enable reading notification messages" to better align with actual functionality
