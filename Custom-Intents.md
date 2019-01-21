@@ -14,6 +14,7 @@ There is no validation so it is up to you to create and test your intent properl
 
 Note:  This feature was leveraged from App Alarm Pro.  You can see documentation for App Alarm here: http://episode6.wordpress.com/2010/03/27/appalarm/
 
+Note: You use either a package name or you set the action, data, and type fields but not both.
 
 = Examples =
 
