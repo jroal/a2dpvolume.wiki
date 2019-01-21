@@ -1,5 +1,7 @@
 #How to create custom Intents for the auto-launch feature.
 
+Note: Custom Android intents are cryptic and tricky to get set up correctly.  This is a feature for advanced Android users.  Be careful  as strange things can happen.  
+
 = What is an Intent? =
 
 Click this link:
@@ -14,7 +16,7 @@ There is no validation so it is up to you to create and test your intent properl
 
 Note:  This feature was leveraged from App Alarm Pro.  You can see documentation for App Alarm here: http://episode6.wordpress.com/2010/03/27/appalarm/
 
-Note: You use either a package name or you set the action, data, and type fields but not both.
+Note: You use either a package name or you set the action, data, and type fields but not both. If you use the "Custom Intent" makes you will not be setting the package.  If you use the "Choose App" you will be setting only the package.
 
 = Examples =
 
