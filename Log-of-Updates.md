@@ -68,7 +68,7 @@ For more details about the changes, see the change list https://github.com/jroal
 
 = 2.12.9.2 & 2.12.9.3 October 15 2017
   * Working to fix issues 250, 252, and 253.  Hopefully this does it but I have not been able to duplicate these issues so there is guessing here.  
-* This is the last version to support SMS directly and API 23 and below.  If you have an older Android version (23 Android 6.0 or less this is the last version you can install.  Side load the app APK file from here: [https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X](https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X)
+* This is the last version to support SMS directly and API 23 and below.  If you have an older Android version (API 23, Android 6.0 or less) this is the last version you can install.  Side load the app APK file from here: [https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X](https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X)
 
 = 2.12.9.1 March 20 2017
   * Still working on the Android 6 permissions.  I made it better but it still does not feel right.  This app is a utility that the user does not spend much time using the UI.  Android 6 permissions are based on a user interactive with the UI.  I need to request all permissions up front.  
