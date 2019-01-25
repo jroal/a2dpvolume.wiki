@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.11.3 January 25, 2019 (release to beta)
+= 2.12.11.3 January 25, 2019 (Play Store Beta)
 * Added more checks to ensure notifications are cleared and updated. Fix for issues [#275](https://github.com/jroal/a2dpvolume/issues/275) and [#277](https://github.com/jroal/a2dpvolume/issues/277).
 
 = 2.12.11.2
