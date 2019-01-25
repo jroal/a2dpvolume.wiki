@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
+= 2.12.11.3
+* Added more checks to ensure notifications are cleared and updated. Fix for issues #275 and #277
+
 = 2.12.11.2
 * Fixed issue where the volume was set back to old volume when 2 devices were connected but only 1 had disconnected.  It now waits until the last device disconnects before setting volumes back to old volume.
 * Fix numerous issues with the custom intent maker.
