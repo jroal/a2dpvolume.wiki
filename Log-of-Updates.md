@@ -2,8 +2,8 @@
 
 For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
 
-= 2.12.11.3
-* Added more checks to ensure notifications are cleared and updated. Fix for issues #275 and #277
+= 2.12.11.3 January 25, 2019 (release to beta)
+* Added more checks to ensure notifications are cleared and updated. Fix for issues [#275](https://github.com/jroal/a2dpvolume/issues/275) and [#277](https://github.com/jroal/a2dpvolume/issues/277).
 
 = 2.12.11.2
 * Fixed issue where the volume was set back to old volume when 2 devices were connected but only 1 had disconnected.  It now waits until the last device disconnects before setting volumes back to old volume.
@@ -53,13 +53,13 @@ For more details about the changes, see the change list https://github.com/jroal
 * Added support for Android 8 an up notification channels.  This allows users to configure notification by foreground versus background. A2DP Volume uses foreground notifications when devices are connected and background notifications when devices are disconnected.  
  
 = 2.12.10 September 30, 2018 (release to alpha)
-* fixed outdated icon crash issue.  This has been causing many crashed for several released. Added checks to esnure only valid icons are used.
+* fixed outdated icon crash issue.  This has been causing many crashed for several released. Added checks to ensure only valid icons are used.
 * Removed floating action bar in device specific location viewer.  Maybe I will get this working later but just removed it for now.
 
 = 2.12.9.5 September 22, 2018 (released to alpha)
 * More work to fix all the issues created by moving the target SDK version to 26 to comply with new Play Store rules.  Also ran lint and cleaned up most of the major issues found such as null pointed exception catchers.  
 * Re-implemented the device specific location in a webview as the older implementation was no longer compatible with the new target SDK of 26. In this new webview there is a floating + button. I intend to make the new button create a home screen shortcut for convenience.  This meant I also had to add another permission to install shortcuts.  I have not completed the implementation of this button so it does not yet work.  I needed to get this alpha out since 2.12.9.4 was very buggy and sadly I had released it to alpha.
-* Fixed the notifications.  This required a but rebuild as notifications have drastically changed.  Functionality is not much different though.
+* Fixed the notifications.  This required a big rebuild as notifications have drastically changed.  Functionality is not much different though.
 
 = 2.12.9.4 September 20, 2018 (alpha release only)
   * Working issues 252.  Made fixes to EditDevice to handle case where app got killed in the process and had a null device.
