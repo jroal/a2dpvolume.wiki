@@ -8,7 +8,7 @@ Start by pulling down the notification shade (slide down from the top of the scr
 Now click on "Minimize".
 ![](http://jimroal.com/A2DPScreens/notify_2.png)
 
-That will do it.  
+Now stop and then restart the service in A2DP Volume to update the notification using the new settings. That will do it.  
 
 If you want to see the details of the settings, follow this:
 
