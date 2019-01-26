@@ -6,6 +6,10 @@ Like most users I prefer to have the background service run silently and minimiz
 
 ![](http://jimroal.com/A2DPScreens/notify_2.png)
 
+That will do it.  
+
+If you want to see the details of the settings, follow this:
+
 ![](http://jimroal.com/A2DPScreens/notify_3.png)
 
 ![](http://jimroal.com/A2DPScreens/notify_4.png)
