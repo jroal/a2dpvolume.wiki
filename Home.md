@@ -14,3 +14,7 @@ Here is a [zip file](https://github.com/jroal/a2dpvolume/files/440618/A2DPVolume
 
 Use this link to opt in to become a beta tester [Beta tester op-in](https://play.google.com/apps/testing/a2dp.Vol)
 
+## News about the Bluetooth volume management in Android 9. 
+
+Volume memory per Bluetooth device: Android 9 will now remember the last volume you set for each of your Bluetooth devices. No more blasting music too loudly when you reconnect to your car or headphones. [https://www.android.com/versions/pie-9-0/](https://www.android.com/versions/pie-9-0/)
+
