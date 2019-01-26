@@ -10,6 +10,7 @@ That will do it.
 
 If you want to see the details of the settings, follow this:
 
+Click the "Manage Notifications" at the bottom of the notification shade.
 ![](http://jimroal.com/A2DPScreens/notify_3.png)
 
 ![](http://jimroal.com/A2DPScreens/notify_4.png)
