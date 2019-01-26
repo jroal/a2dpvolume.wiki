@@ -84,6 +84,8 @@ Make sure your Bluetooth is enabled before scanning for devices. Devices may not
 If "respond to car mode" is checked in the main preferences, a "Car Dock" device will be added to the device list. If respond to Home Dock is checked, a "Home Dock" device will be added to the list. If respond to Headset is checked, a "Headset" device will be added to the list. These devices can be configured like any other device in the list. They are not Bluetooth devices. Instead, they are modes the Android device can trigger. This is useful if you want to enjoy all the same features of a Bluetooth device (volume adjust, location capture, etc). Once you enable these special devices, you need to click the "find devices" button to get them added to your device list.
 Preferences
 
+## Preferences
+
 There are several preferences for the user to set.
 
 *    Start at Boot. If you check this box the program will launch the service in the background after the device is done booting up. This way you don't need to remember to start it every time you restart the device. In order for this to work, you must install to the device and not the SD card.
