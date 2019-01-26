@@ -11,7 +11,7 @@ After you install A2DP volume and get all your devices set up, make sure you ena
 
 ![](http://jimroal.com/A2DPScreens/preferences2b.png)
 
-The screen above shows both "enable reading text messages" and "enable reading notification messages" checked. This can result in messages being read twice if you were to also select your SMS app in the "apps for notifications" menu. If you use an app like Hangouts or Facebook Messenger for SMS and want both the SMS and other messages read, use the notification reader only and uncheck "enable reading text messages" above. Note: the SMS reader feature was removed in version 2.12.11 and up to comply with Play Store policies.  If you want to hear SMS (text) messages you will need to add your default SMS app to the notification reader list.
+Note: the SMS reader feature was removed in version 2.12.11 and up to comply with Play Store policies.  If you want to hear SMS (text) messages you will need to add your default SMS app to the notification reader list.
 
 Back out of the preferences with the Android back button so they take effect.  Now go to each device and check the "enable reading text messages?" checkbox.  In the device specific settings, "enable reading text messages" actually enables the reading of any messages. The app preferences defines what messages could be read and device specific settings allows them to be read or not.  
 
