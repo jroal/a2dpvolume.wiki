@@ -5,13 +5,6 @@ Like most users I prefer to have the background service run silently and minimiz
 Start by pulling down the notification shade (slide down from the top of the screen).  Then slide slowly to the right on the A2DP Volume notification until you see the gear.  Then click on the gear.
 ![](http://jimroal.com/A2DPScreens/notify_1.png)
 
-Now click on "Minimize".
-![](http://jimroal.com/A2DPScreens/notify_2.png)
-
-Now stop and then restart the service in A2DP Volume to update the notification using the new settings. That will do it.  
-
-If you want to see the details of the settings, follow this:
-
 Click the "Manage Notifications" at the bottom of the notification shade.
 ![](http://jimroal.com/A2DPScreens/notify_3.png)
 
@@ -22,3 +15,5 @@ Click the "Manage Notifications" at the bottom of the notification shade.
 ![](http://jimroal.com/A2DPScreens/notify_6.png)
 
 ![](http://jimroal.com/A2DPScreens/notify_7.png)
+Now stop and then restart the service in A2DP Volume to update the notification using the new settings. That will do it.  
+
