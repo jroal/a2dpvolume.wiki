@@ -147,6 +147,8 @@ This app will request all permissions when you first open it.  Since it is a uti
 
 ![](http://jimroal.com/A2DPScreens/Permissions.png)
 
+Note: SMS and Contacts permissions were removed with version 2.12.11.
+
 ## Database Management (Manage Data from Menu)
 
 There is a utility in the options menu to export the database to the SD card as XML or SQLite database. I found this in an example and decided to implement it. There is an import feature as well. This assumes that you exported earlier and it looks in the export directory defined in the application for the file name also defined by the application. It can only import a SQLite database that was created by the application.
