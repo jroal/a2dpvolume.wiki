@@ -1,6 +1,11 @@
 #Major updates after V1.2.3.  
 
-For more details about the changes, see the change list https://github.com/jroal/a2dpvolume/commits/master
+For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
+
+= 2.12.11.5 and 2.12.11.6 January 27, 2019
+* Fixes for notification problems (many bug fixes)
+* Fixes for location capture to improve storing a device specific location
+* Added log tags to improve troubleshooting
 
 = 2.12.11.4 January 26, 2019 (Play Store Beta)
 * Bug fixes for notification crashing after last release
