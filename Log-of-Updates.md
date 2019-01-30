@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-= 2.12.11.5, 2.12.11.6, 2.12.11.7 January 27, 2019
+= 2.12.11.5, 2.12.11.6, 2.12.11.7 January 29, 2019 (beta)
 * Fixes for notification problems (many bug fixes)
 * Fixes for location capture to improve storing a device specific location
 * Added log tags to improve troubleshooting
