@@ -11,29 +11,29 @@ For more details about the changes, see the change list [https://github.com/jroa
 ## 2.12.11.4 January 26, 2019 (Play Store Beta)
 * Bug fixes for notification crashing after last release
 
-= 2.12.11.3 January 25, 2019 (Play Store Beta)
+## 2.12.11.3 January 25, 2019 (Play Store Beta)
 * Added more checks to ensure notifications are cleared and updated. Fix for issues [#275](https://github.com/jroal/a2dpvolume/issues/275) and [#277](https://github.com/jroal/a2dpvolume/issues/277).
 
-= 2.12.11.2
+## 2.12.11.2
 * Fixed issue where the volume was set back to old volume when 2 devices were connected but only 1 had disconnected.  It now waits until the last device disconnects before setting volumes back to old volume.
 * Fix numerous issues with the custom intent maker.
 * Removed Pandora integration.  This had not really worked in a very long time anyway.
 
-= 2.12.11.1 December 29, 2018 Play Store Beta
+## 2.12.11.1 December 29, 2018 Play Store Beta
 * renamed the setting per device from "enable reading text messages" to "enable reading notification messages" to better align with actual functionality
 * Fixed issue where Android Messages notifications were read twice.
 * Fixed issue #273 which prevented old volume from being captured except at app start.
 * Added updates to Russian strings.
 
-= 2.12.11 December 23. 2018 Play Store beta
+## 2.12.11 December 23. 2018 Play Store beta
 * Removed SMS reading features and related permissions.  This was done to comply with new Play Store policy. This removed permissions for RECEIVE_SMS, READ_CONTACTS, AND GET_ACCOUNTS. Note: The notification reader is still there.  SMS messages can still be read using the notification reader feature.  Just add your SMS app to the apps for reading notifications.  
 
-= 2.12.10.6 November 30, 2018 Play Store released
+## 2.12.10.6 November 30, 2018 Play Store released
 * Fixed notification to have only one at a time.  I had implemented this initially to have StoreLoc create a different notification ID which resulted in 2 notifications at the same time while capturing location.  Now tyhe app will only show one at a time.
 * Fixed issue where old volume were captured inappropriately setting them to an already adjusted volume. Added a check to make sure nothing had already adjusted the volume prior to storing the old volume.
 * Fixed issue where null could be returned for the device name when storing location causing StorLok service to crash.
 
-= 2.12.10.5 November 21, 2018 (released to Alpha)
+## 2.12.10.5 November 21, 2018 (released to Alpha)
 * Replace TTS Ready toast message with message in notification.  Also added broadcast receiver to service.java so notification updates can be called from other activities and services.  Added this call to storeloc and main.
 * Replace location capture countdown toasts with progress bar in notification.
 * Use NotificationManagerCompat in all Android versions.  Had previously mixed with NotificationManager.
@@ -43,60 +43,60 @@ For more details about the changes, see the change list [https://github.com/jroa
 * Handled the use case where the location is being captured by another app so listeners to not trigger an update in A2DP volume so the location data was not stored for the widget or the button.  See [issue 270](https://github.com/jroal/a2dpvolume/issues/270) for details.
 * Removed shutting down the text to speech engine when Bluetooth is turned OFF.  If you were using this app to read out messages for a non-Bluetooth device (such as Car Mode) and you switched Bluetooth OFF after enterning Car Mode the TTS engine was shut down.
 
-= 2.12.10.4 November 20, 2018
+## 2.12.10.4 November 20, 2018
 * Added icon check in notification function to ensure a valid icon is used.
 * Removed "select homescreen shortcut" from list of start app on connect options.  This did not work and creating a shortcut does so there was no use.
 * Fixed the starter.java to handle changes in Android API 26 that require starting in foreground.  See [Issue 271](https://github.com/jroal/a2dpvolume/issues/271) 
 * Implemented foreground notification in StoreLoc.java for location capturing to ensure it does not get killed by OS in Android 8 and up.  See issue [270](https://github.com/jroal/a2dpvolume/issues/270)
 
-= 2.12.10.3 November 9, 2018 (release to production 11/10 2018)
+## 2.12.10.3 November 9, 2018 (release to production 11/10 2018)
 * Added French and Japanese translations updates.
 * Added some missing icons.  Recreated launcher icon and car icon (from same original art). Recreated icon folder structure.
  
-= 2.12.10.2 October 20, 2018 (released to alpha)
+## 2.12.10.2 October 20, 2018 (released to alpha)
 * Added action bar functionality (up arrow) to sub-activities.
 * Fixed several accessibility issues: color problems, layout item sizes, button borders, start/end versus left/right, check box size, etc.  These changes should make the app easier to use. 
 * Fixed many issues with the message reader including: stream not correct, message not read, Bluetooth stays on-call after message complete when using voice call stream, and more.  See also issue 262.  
 
-= 2.12.10.1 October 5, 2018
+## 2.12.10.1 October 5, 2018
 * Added support for Android 8 an up notification channels.  This allows users to configure notification by foreground versus background. A2DP Volume uses foreground notifications when devices are connected and background notifications when devices are disconnected.  
  
-= 2.12.10 September 30, 2018 (release to alpha)
+## 2.12.10 September 30, 2018 (release to alpha)
 * fixed outdated icon crash issue.  This has been causing many crashed for several released. Added checks to ensure only valid icons are used.
 * Removed floating action bar in device specific location viewer.  Maybe I will get this working later but just removed it for now.
 
-= 2.12.9.5 September 22, 2018 (released to alpha)
+## 2.12.9.5 September 22, 2018 (released to alpha)
 * More work to fix all the issues created by moving the target SDK version to 26 to comply with new Play Store rules.  Also ran lint and cleaned up most of the major issues found such as null pointed exception catchers.  
 * Re-implemented the device specific location in a webview as the older implementation was no longer compatible with the new target SDK of 26. In this new webview there is a floating + button. I intend to make the new button create a home screen shortcut for convenience.  This meant I also had to add another permission to install shortcuts.  I have not completed the implementation of this button so it does not yet work.  I needed to get this alpha out since 2.12.9.4 was very buggy and sadly I had released it to alpha.
 * Fixed the notifications.  This required a big rebuild as notifications have drastically changed.  Functionality is not much different though.
 
-= 2.12.9.4 September 20, 2018 (alpha release only)
+## 2.12.9.4 September 20, 2018 (alpha release only)
   * Working issues 252.  Made fixes to EditDevice to handle case where app got killed in the process and had a null device.
   * Updated the target version to 26 per Play Store new rules.  
   * Limited media volume adjustment feature to devices running Android versions less that 27.  This is to prevent the volume from constantly being adjusted since devices with Android 9 have the volume adjustment built into the OS now.
 
-= 2.12.9.2 & 2.12.9.3 October 15 2017
+## 2.12.9.2 & 2.12.9.3 October 15 2017
   * Working to fix issues 250, 252, and 253.  Hopefully this does it but I have not been able to duplicate these issues so there is guessing here.  
 * This is the last version to support SMS directly and API 23 and below.  If you have an older Android version (API 23, Android 6.0 or less) this is the last version you can install.  Side load the app APK file from here: [https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X](https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X)
 
-= 2.12.9.1 March 20 2017
+## 2.12.9.1 March 20 2017
   * Still working on the Android 6 permissions.  I made it better but it still does not feel right.  This app is a utility that the user does not spend much time using the UI.  Android 6 permissions are based on a user interactive with the UI.  I need to request all permissions up front.  
 
-= 2.12.9 March 17 2017
+## 2.12.9 March 17 2017
   * Fixed [issue 232](https://github.com/jroal/a2dpvolume/issues/232) where permissions were needed for Android 6.0 and up.  Also fixed this for all other permissions.
   * Fixed [issue 230](https://github.com/jroal/a2dpvolume/issues/230) for showing Bluetooth alias names when available.
   * Added feature to "manage Data" menu to push Bluetooth alias names back to Android.  Now you can use the names you created in for devices in A2DP Volume and push those back to Android Bluetooth settings.
 
-= 2.12.8 November 6 2016 (published)
+## 2.12.8 November 6 2016 (published)
   * Added better notification reading support.  Specifically handled Allo too.
 
-= 2.12.7 September 5, 2016 (published)
+## 2.12.7 September 5, 2016 (published)
   * Finally got [issue 226](https://github.com/jroal/a2dpvolume/issues/226) resolved correctly.
 
-= 2.12.6 September 5, 2016 (Not on Play Store!)
+## 2.12.6 September 5, 2016 (Not on Play Store!)
   * Worked issue 226.  Made this release as a work around but this cannot be deployed through the Play Store.  It can be side loaded.  The [zip file is here](https://github.com/jroal/a2dpvolume/files/455188/A2DPVolume_2.12.6.zip).  Unzip it and install the apk file.
 
-= 2.12.5 August 27, 2016
+## 2.12.5 August 27, 2016
   * Fixed [issue 220](https://github.com/jroal/a2dpvolume/issues/220), [222](https://github.com/jroal/a2dpvolume/issues/222), and [224](https://github.com/jroal/a2dpvolume/issues/224).
 
 = 2.12.4 July 16, 2016
