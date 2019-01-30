@@ -1,4 +1,4 @@
-#Major updates after V1.2.3.  
+# Major updates after V1.2.3.  
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
