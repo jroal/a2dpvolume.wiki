@@ -1,10 +1,10 @@
-Welcome to the A2DPVolume wiki!
+# Welcome to the A2DPVolume Wiki!
 
 Get started here: https://github.com/jroal/a2dpvolume/wiki/Quick-Start-Guide
 
 Read the full manual here: https://github.com/jroal/a2dpvolume/wiki/Manual
 
-Read this page https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings to get the notification reader working.
+Read this page https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings to get the notification reader working. Note also that since version 2.12.11 the SMS reader was removed to comply with Play Store policy changes.  Now you will need to use the notification reader to read SMS.
 
 See other wiki pages to the right.
 
