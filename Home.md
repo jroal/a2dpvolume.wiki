@@ -16,5 +16,5 @@ Use this link to opt in to become a beta tester [Beta tester op-in](https://play
 
 ## News about the Bluetooth volume management in Android 9. 
 
-Volume memory per Bluetooth device: Android 9 will now remember the last volume you set for each of your Bluetooth devices. No more blasting music too loudly when you reconnect to your car or headphones. [https://www.android.com/versions/pie-9-0/](https://www.android.com/versions/pie-9-0/)
+Volume memory per Bluetooth device: Android 9 will now remember the last volume you set for each of your Bluetooth devices. No more blasting music too loudly when you reconnect to your car or headphones. [https://www.android.com/versions/pie-9-0/](https://www.android.com/versions/pie-9-0/).  Because of this, A2DP Volume has disabled the media volume features to prevent problems.  If you have Android 9 and up, you can't use A2DP Volume for the media volume adjustment feature.
 
