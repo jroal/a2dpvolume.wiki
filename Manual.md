@@ -3,7 +3,8 @@
 # User Manual
 
 Caution: There are copies of this app being sold or redistributed with ads. Do not use these copies! Make sure you get the real version on the play store by developer JimRoal? (https://play.google.com/store/search?q=JimRoal&c=apps). My software is free, open source, and no ads. I create it for my own use and give it away for free, no strings attached. It is just a hobby for me.
-Using the A2DP Volume app
+
+## Using the A2DP Volume app
 
 * Use an Android bar code scanner from your Android device to scan this QR code
 ![](http://jimroal.com/exe/QR.png)
@@ -13,13 +14,11 @@ This manual represents the latest version of the A2DP Volume application. If you
 
 # Installation
 
-Requires Android 6.0 or higher. Version 2.12.9.2 and other supported back to 4.03.  Version 2.9.8 and below required Android 2.2 and most of those versions are still available on the downloads page. If you have an older device and you go to the Play Store you can still download 2.9.8.
+Requires Android 6.0 or higher. Version 2.12.9.2 and other supported back to 4.03.  Version 2.9.8 and below required Android 2.2 and most of those versions are still [available here](https://1drv.ms/f/s!AgUbpiol3wYLux6pg4EQ-ee8sGci).
 
-Make sure you set your task killer to ignore this application.
+If you are using a task killer, make sure you set your task killer to ignore this application.
 
 If you would like this app to do something else please submit an enhancement request here: https://github.com/jroal/a2dpvolume/issues Some people have given the app a 1 star rating for it not having features they wanted. Please do not give the app a bad rating for not having the features you wanted!
-
-You can also just search Android Market for A2DP Volume
 
 # Overview
 
@@ -45,7 +44,7 @@ You can also just search Android Market for A2DP Volume
 *    Disconnect WIFI when Bluetooth connects: Check this box if you need to have WIFI automatically disabled when the device you are configuring device connects. When the device disconnects, the WIFI state will return to its previous state.
 *    Enable GPS while connected: Check this box if you want GPS enabled while this device is connected. When the device disconnects, GPS will stay enabled until the location is captured, then will return to the previous state. Note: This was no longer supported in Android 4.0 and up and it was completely removed from the app in 2.11.2.
 *    Silence notifications while connected: Check this box if you don't want your music interrupted with notifications while driving.
-*    Enable Reading Text Messages?: if checked, and you have enabled this in the preferences as well, text messages (SMS) will be read to you via the audio stream while this device is connected. Version 2.9.0 and up will also read Google Talk messages if you are signed in with your Google Talk app. Version 2.11.0 and up added the ability to read notification messages from several apps like Hangouts, Skype, calendars, IBM Sametime, and a few others. You must enable A2DP Volume in accessibility in Android to make this work!*
+*    Enable Reading Notification Messages?: if checked, and you have enabled this in the preferences as well, the notification messages you choose will be read to you via the audio stream you selected while this device is connected.  You must enable A2DP Volume in notification access settings in Android to make this work!*
 *    Set Media Volume on connect?: if checked, the media volume will be adjusted to the slider bar value when a device connects. Note: Android 9 and up implemented this feature in the OS so it is not available in A2DP Volume for Android 9 and up.  
 *    Media Volume slider bar: is the media volume that will be set when connected to Bluetooth. Note: This only raises the volume to the max level supported by the device. This is not a volume booster app.
 *    Set Phone Volume on connect?: if checked, the in-call phone volume will be adjusted to the slider bar value when a device connects.
@@ -56,8 +55,8 @@ You can also just search Android Market for A2DP Volume
 *    Launch Car Mode: This will put the Android UI in Car Mode. Behavior here all depends on your device and what car mode means for it. Most devices will open a new UI optimized for driving. Others may require the home button be pressed to enter car mode. (added in 2.11.2)
 *    Also connect to Bluetooth device: If you want to connect to another paired device, use the button to select that device to connect to. The device MAC address will show in the test box. You can clear the text box so it will not also connect to any Bluetooth device. See the tips wiki for more details.
 *    Connected Icon: This allows you to select an icon for when a device connects.*
-*    Delay for reading text message: This is the time delay between notification of a text message (SMS) and the reader actually reading it to you. This is used to handle your phones notification to prevent the text message from being read until your notification is done.
-*    SMS Stream: A stream is a path for the sound to travel. The phone and connected Bluetooth equipment will support various streams. This selection will let you choose which one the text message is read through. Music Stream will use the stereo A2DP stream. Voice Call Stream will use the handsfree speakerphone stream. Alarm Stream will use the path that alarm sounds use. Each phone and Bluetooth device is a bit different. Some of these may not work properly with your devices. You will just have to try each of them to see what works best for your situation. Since 2.9.0 this stream will also be used for reading Google Talk messages.
+*    Delay for reading text message: This is the time delay between a notification being posted and the reader actually reading it to you. This is used to help with problems where the first part of the message may be cut off. Set by trial and error to find what works best on your device.
+*    Message Stream: A stream is a path for the sound to travel. The phone and connected Bluetooth equipment will support various streams. This selection will let you choose which one the notification message is read through. Music Stream will use the stereo A2DP stream. Voice Call Stream will use the handsfree speakerphone stream. Alarm Stream will use the path that alarm sounds use. Each phone and Bluetooth device is a bit different. Some of these may not work properly with your devices. You will just have to try each of them to see what works best for your situation.
 *    Volume adjust delay: This is the time in seconds that A2DP Volume will wait after the first Bluetooth profile connects before the volume is adjusted. This is used to prevent volume adjustments prior to the A2DP stream being active.
 *    Automatically remember last used media volume on disconnect: Check this to have A2DP volume capture where you left the media volume while the device was connected to use when the device connects again. There have been many problems using this feature!  I recommend NOT using this.  Many complaints have been fixed by turning this off (unchecking it).  Honestly I should just remove it.  
 *    Ramp volume up: You can use this to have the volume ramp up rather than just jumping to the connected setting. The ramp will increment the volume once per second until the selected volume is reached.
@@ -75,7 +74,7 @@ In order to read notification messages while connected you must enable A2DP Volu
 
 ## Setting up devices
 
-You must use the standard Android Bluetooth manager to find and pair with devices before using this application. In order to manage device specific settings, click the Find A2DP Devices button. This will look for all bonded (paired) Bluetooth devices, create a new database table, and load your Bluetooth devices into it. Bonded devices are all the devices you have ever paired with and stored. You can click on any device in the list to edit the settings. Click the save button to store your device settings. The back button will exit the device editor without saving your changes.
+You must use the standard Android Bluetooth manager to find and pair with devices before using this application. In order to manage device specific settings, click the Find Devices button. This will look for all bonded (paired) Bluetooth devices, create a new database table, and load your Bluetooth devices into it. Bonded devices are all the devices you have ever paired with and stored. You can click on any device in the list to edit the settings. Click the save button to store your device settings. The back button will exit the device editor without saving your changes.
 
 If you click the Find Devices button after you have already loaded devices any new devices will be added to the database with default settings (set volume on connect, max volume, device name = received name in Android). Any devices already in the database are unaltered. Unpaired devices do not get removed during this function. You can remove a device by short press on the device in the list and then use the delete button.
 
@@ -96,10 +95,10 @@ There are several preferences for the user to set.
 *    Respond to Home Dock. This will create a Home Dock device in the device list (after find devices is used) that will react to the Home Dock connect and disconnect events, similar to a Bluetooth connect/disconnect event.
 *    Respond to Headset. This will create a Headset device in the device list (after find devices is used) that will react to the Headset (stereo jack) connect and disconnect events, similar to a Bluetooth connect/disconnect event.
 *    Respond to Power Connection. This will create a Power Connection device in the device list (after find devices is used) that will react to the device power connect and disconnect events, similar to a Bluetooth connect/disconnect event. Power connection refers to plugging the device into a power source to charge the battery.
-*    Enable Reading Text Messages. This will enable the text message (SMS) reader feature. This feature will read the text message over the audio stream using Google Text To Speech (TTS) services. You must has a TTS service installed for this to work. There are several TTS applications on the Android Market for free. Pico TTS or eSpeak TTS for instance. When you enable this feature A2DP Volume will test for a TTS service being available and ask you to install one if not. Enabling this feature here just prepares A2DP Volume to read SMS. You must also set up the devices you want this feature to work on individually. For more info on this feature see https://github.com/jroal/a2dpvolume/wiki/Reading-Messages
-*    Enable reading notification messages. This feature allows the app to read out certain messages from the notification bar. You MUST have A2DP Volume enabled in the Android accessibility services for this to work. When a new notification shows up on the notification bar, A2DP Volume will read it out loud. See details below, and here https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings 
+*    Enable Reading Text Messages. **Removed in 2.12.11 and up**.  Use the notification reader instead.  This will enable the text message (SMS) reader feature. This feature will read the text message over the audio stream using Google Text To Speech (TTS) services. You must has a TTS service installed for this to work. There are several TTS applications on the Play Storet for free. Pico TTS or eSpeak TTS for instance. When you enable this feature A2DP Volume will test for a TTS service being available and ask you to install one if not. Enabling this feature here just prepares A2DP Volume to read SMS. You must also set up the devices you want this feature to work on individually. For more info on this feature see https://github.com/jroal/a2dpvolume/wiki/Reading-Messages
+*    Enable reading notification messages. This feature allows the app to read out messages from the notification bar. You MUST have A2DP Volume enabled in the Android notification access settings for this to work. When a new notification shows up on the notification bar, A2DP Volume will read it out loud if you selected that app in the "apps for notifications" preference. See details below, and here https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings 
 
->If you don't want to use this feature you can uncheck this preference. You do not need to unselect all apps in the "apps for accessibility". Also, you can turn this OFF in Android accessibility settings.
+>If you don't want to use this feature you can uncheck this preference. You do not need to unselect all apps in the "apps for notifications" preference. Also, you can turn this OFF in Android notification access settings.
 
 *    Hide Volume Pop-up. When A2DP Volume adjusts volumes a user interface is shown so you can see the adjustment being made. Some users complained about this feature so I added this setting to hide it if you like.
 *    GPS Location Listener Timeout. This sets the maximum time the location services (all of them) will run looking for a better location fix. After this time, the location listeners will give up and turn OFF. This is done for 2 reasons. The most important reason being that after too long you are not likely near your car anymore. The other being to conserve the battery.
@@ -111,7 +110,7 @@ Note: you must stop and restart the service if you made preference changes while
 
 ## Reading Notifications (notification access in Android 4.3, app version 2.12.2 and up)
 
-Version 2.12.2 and up implemented the new notification listener service available in Android 4.3 and up.  In order to make the notification reader work, you must enable A2DP Volume in your Android notification settings.  Go to [settings] -> [sound & notification] -> [notification access] in the advanced section at the bottom.  Check the box next to A2DP Volume.  This will give A2DP Volume access to ready notifications.
+Version 2.12.2 and up implemented the new notification listener service available in Android 4.3 and up.  In order to make the notification reader work, you must enable A2DP Volume in your Android notification settings.  Go to [settings] -> [sound & notification] -> [notification access] in the advanced section at the bottom.  Different devices may have a different way to get to these settings. Check the box (or slide the switch) next to A2DP Volume.  This will give A2DP Volume access to read notifications.
 
 ## Reading Notifications (old Accessibility Service, app version 2.11.12 and earlier)
 
@@ -121,7 +120,7 @@ Since this feature utilized the accessibility framework within Android, you must
 
 ### Notification Reading
 
-When a notification comes in, and you have connected to a device (A2DP Volume shows connected) the text that is briefly shown in the notification bar will be read to you. The text that is shown varies by app. For more information and detailed instructions, go here: https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings
+Once you configure A2DP Volume to enable notification reading, and have given A2DP Volume notification reading access, and selected the apps that would want to read notifications from in the preferences, A2DP Volume is now ready to read notifications when connected to a device. When a notification comes in, and you have connected to a device (A2DP Volume shows connected) and that devicve is configured to read notifications, the text that is briefly shown in the notification bar will be read to you. The text that is shown varies by app. For more information and detailed instructions, go here: https://github.com/jroal/a2dpvolume/wiki/Notification-Reader-Settings
 
 It is up to the apps to determine what they put in notifications. Hangouts for instance will put the text of the first unread message in the notification but subsequent messages from that sender will get rolled up into the sender name and the number of unread messages. For instance, the first unread message might say "Joe Smith: hi". The next message Joe sends will be shown as "Joe Smith: 2 new messages". Skype will put the text of every message in the notification.
 
@@ -179,19 +178,15 @@ The widget can be used as a shortcut to view the last stored location. In order 
 
 ## Caveats
 
-*    If you plan to use the text message reader, you must first enable it in the preferences. You must ALSO enable it for each device. Different phones and Bluetooth devices act differently. You will need to try each of the SMS stream settings (in preferences) until you find one that works best. If none work for you, please post an issue with details about your phone and device details. 
+*    If you plan to use the message reader, you must first enable it in the preferences. You must ALSO enable it for each device. Different phones and Bluetooth devices act differently. You will need to try each of the stream settings (in preferences) until you find one that works best. If none work for you, please post an issue with details about your phone and device details. 
 
 *    Long press of a Bluetooth device in the list will show a pop-up window of the details of that device. There is also a button for the devices last captured location. 
 
 *    Car Mode is supported in Android 2.2 and higher. This is generally triggered by an application that is preinstalled in your device, but other applications can also enter and exit Car Mode. For instance, on the original Droid the application is called "Car Home". 
 
-*    Droid 2 Car Dock does not trigger Car Mode for some strange reason. You can get other Car Mode applications in the Android market that do trigger Car Mode. 
-
-*    If you want to trigger a location capture manually, just open and close your Car Mode application. 
-
 *    If the application is killed with a task killer application, the features will not work correctly. You may not capture a location on disconnect, the volume may be left at the connected setting, etc. Make sure you add it to the ignore list in your task killer. 
 
-*    The device specific location data is stored in html files. You can use a file explorer such as ES File Explorer to locate these files. Prior to version 2.0.5 they were stored in a directory called A2DPVol. Long press the file you are interested in and it will give you the option to create a desktop shortcut for it. Now anytime you want to see the last stored location of that device, you can just click this icon from the desktop. 
+*    The device specific location data is stored in html files. You can use a file explorer such as ES File Explorer to locate these files. They are stored in a directory called A2DPVol. Long press the file you are interested in and it will give you the option to create a desktop shortcut for it. Now anytime you want to see the last stored location of that device, you can just click this icon from the desktop. 
 
 *    Be careful when using the Bluetooth device connect feature. Make sure you have that device configured properly to prevent any circular loops. For instance, don't have device 1 connect to device 2, and device 2 connect to device 1. This may cause an infinite loop. If this happens, get the device out of range so it cannot connect to any Bluetooth devices and reconfigure the devices in A2DP Volume. 
 
