@@ -4,7 +4,7 @@
 
 Caution: There are copies of this app being sold or redistributed with ads. Do not use these copies! Make sure you get the real version on the play store by developer JimRoal? (https://play.google.com/store/search?q=JimRoal&c=apps). My software is free, open source, and no ads. I create it for my own use and give it away for free, no strings attached. It is just a hobby for me.
 
-## Using the A2DP Volume app
+## Finding the A2DP Volume app
 
 * Use an Android bar code scanner from your Android device to scan this QR code
 ![](http://jimroal.com/exe/QR.png)
@@ -19,6 +19,8 @@ Requires Android 6.0 or higher. Version 2.12.9.2 and other supported back to 4.0
 If you are using a task killer, make sure you set your task killer to ignore this application.
 
 If you would like this app to do something else please submit an enhancement request here: https://github.com/jroal/a2dpvolume/issues Some people have given the app a 1 star rating for it not having features they wanted. Please do not give the app a bad rating for not having the features you wanted!
+
+Here is a simple video to get you started. https://youtu.be/LreUUQjHjPc
 
 # Overview
 
