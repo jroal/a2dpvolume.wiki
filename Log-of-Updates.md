@@ -5,6 +5,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 ## 2.12.12.1 February 2019
 * Upgraded target SDK to 28.
 * Fixed issues around pausing and resuming music to read messages.  
+* Fixed to old media volume capture.
 
 ## 2.12.12 February 3, 2019 (beta)
 * Removed notification visibility preference and created shortcut to Android notification settings for app.
