@@ -2,10 +2,10 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.12.12.1 February 2019
+## 2.12.12.1 February 3, 2019 (beta)
 * Upgraded target SDK to 28.
 * Fixed issues around pausing and resuming music to read messages.  
-* Fixed to old media volume capture.
+* Fixed more old media volume capture problems.
 
 ## 2.12.12 February 3, 2019 (beta)
 * Removed notification visibility preference and created shortcut to Android notification settings for app.
