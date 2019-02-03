@@ -2,7 +2,11 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.12.11.9
+## 2.12.12 February 3, 2019
+* Removed notification visibility preference and created shortcut to Android notification settings for app.
+* Added back the ability to set media volume on Android 9 and up.  Even though users should not use this as it may fight with Androids own media volume management, I get too many negative reviews from removing this.  I think this will break more than it fixes but I am tired of the bad reviews from people who are not aware of Android 9 media volume management. At this point I guess it is less bad to let them find out the hard way.
+
+## 2.12.11.9 February 2, 2019 (beta)
 * Fixed OnDestroy for service to check if receivers are registered before attempting to unregister.  I doubt this will change much but it could.
 * Fixed receiver registering and unregistering in the service.java class.  These caused many issues from crashing, to messages being read twice. Thanks cprhokie for finding this!
 
