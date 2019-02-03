@@ -2,6 +2,10 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
+## 2.12.12.2 Febvuary 2019
+* Made Android 9 and up default device settings to not set media volume on connect.  Users can still reconfigure this though.
+
+
 ## 2.12.12.1 February 3, 2019 (beta)
 * Upgraded target SDK to 28.
 * Fixed issues around pausing and resuming music to read messages.  
