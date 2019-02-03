@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.12.12 February 3, 2019
+## 2.12.12 February 3, 2019 (beta)
 * Removed notification visibility preference and created shortcut to Android notification settings for app.
 * Added back the ability to set media volume on Android 9 and up.  Even though users should not use this as it may fight with Androids own media volume management, I get too many negative reviews from removing this.  I think this will break more than it fixes but I am tired of the bad reviews from people who are not aware of Android 9 media volume management. At this point I guess it is less bad to let them find out the hard way.
 
