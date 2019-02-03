@@ -9,6 +9,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 ## 2.12.11.9 February 2, 2019 (beta)
 * Fixed OnDestroy for service to check if receivers are registered before attempting to unregister.  I doubt this will change much but it could.
 * Fixed receiver registering and unregistering in the service.java class.  These caused many issues from crashing, to messages being read twice. Thanks cprhokie for finding this!
+* Added check to make open notification access settings so users would enable A2DP Volume to allow notification reader to work.
 
 ## 2.12.11.5, 2.12.11.6, 2.12.11.7 January 29, 2019 (beta)
 * Fixes for notification problems (many bug fixes)
