@@ -4,7 +4,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 
 ## 2.12.12.2 Febvuary 2019
 * Made Android 9 and up default device settings to not set media volume on connect.  Users can still reconfigure this though.
-* Cleaned out old unused code, remove context in function calls, ensured context was consistent
+* Cleaned out old unused code, remove context in function calls, ensured context was consistent. Removed all the old Pandora integration.
 * More work on resuming music play when voice call stream is used.
 * Added more error and information logging
 
