@@ -2,19 +2,21 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.12.12.2 Febvuary 2019
+## 2.12.12.2 (161) February 2019
 * Made Android 9 and up default device settings to not set media volume on connect.  Users can still reconfigure this though.
 * Cleaned out old unused code, remove context in function calls, ensured context was consistent. Removed all the old Pandora integration.
 * More work on resuming music play when voice call stream is used.
 * Added more error and information logging
+* Fixed crash in service when added referrer
+* fixed issue in NotificationCatcher that can cause array index out of bounds.
 
 
-## 2.12.12.1 February 3, 2019 (beta)
+## 2.12.12.1 (160) February 3, 2019 (beta)
 * Upgraded target SDK to 28.
 * Fixed issues around pausing and resuming music to read messages.  
 * Fixed more old media volume capture problems.
 
-## 2.12.12 February 3, 2019 (beta)
+## 2.12.12 (159) February 3, 2019 (beta)
 * Removed notification visibility preference and created shortcut to Android notification settings for app.
 * Added back the ability to set media volume on Android 9 and up.  Even though users should not use this as it may fight with Androids own media volume management, I get too many negative reviews from removing this.  I think this will break more than it fixes but I am tired of the bad reviews from people who are not aware of Android 9 media volume management. At this point I guess it is less bad to let them find out the hard way.
 
@@ -86,7 +88,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 * fixed outdated icon crash issue.  This has been causing many crashed for several released. Added checks to ensure only valid icons are used.
 * Removed floating action bar in device specific location viewer.  Maybe I will get this working later but just removed it for now.
 
-## 2.12.9.5 September 22, 2018 (released to alpha)
+## 2.12.9.5 (141) September 22, 2018 (released to alpha)
 * More work to fix all the issues created by moving the target SDK version to 26 to comply with new Play Store rules.  Also ran lint and cleaned up most of the major issues found such as null pointed exception catchers.  
 * Re-implemented the device specific location in a webview as the older implementation was no longer compatible with the new target SDK of 26. In this new webview there is a floating + button. I intend to make the new button create a home screen shortcut for convenience.  This meant I also had to add another permission to install shortcuts.  I have not completed the implementation of this button so it does not yet work.  I needed to get this alpha out since 2.12.9.4 was very buggy and sadly I had released it to alpha.
 * Fixed the notifications.  This required a big rebuild as notifications have drastically changed.  Functionality is not much different though.
@@ -96,11 +98,11 @@ For more details about the changes, see the change list [https://github.com/jroa
   * Updated the target version to 26 per Play Store new rules.  
   * Limited media volume adjustment feature to devices running Android versions less that 27.  This is to prevent the volume from constantly being adjusted since devices with Android 9 have the volume adjustment built into the OS now.
 
-## 2.12.9.2 & 2.12.9.3 October 15 2017
+## 2.12.9.2 (137) & 2.12.9.3 (138) October 15 2017
   * Working to fix issues 250, 252, and 253.  Hopefully this does it but I have not been able to duplicate these issues so there is guessing here.  
 * This is the last version to support SMS directly and API 23 and below.  If you have an older Android version (API 23, Android 6.0 or less) this is the last version you can install.  Side load the app APK file from here: [https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X](https://1drv.ms/u/s!AgUbpiol3wYLvHMXwQjyuXANg-3X)
 
-## 2.12.9.1 March 20 2017
+## 2.12.9.1 (136) March 20 2017
   * Still working on the Android 6 permissions.  I made it better but it still does not feel right.  This app is a utility that the user does not spend much time using the UI.  Android 6 permissions are based on a user interactive with the UI.  I need to request all permissions up front.  
 
 ## 2.12.9 March 17 2017
@@ -129,7 +131,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 = 2.12.3 July 2, 2016 (alpha)
   * Moved the processing of notifications into a new thread to improve stability.
 
-= 2.12.3 July 1, 2016 (alpha)
+= 2.12.3 (128) July 1, 2016 (alpha)
   * Fixed [issue 201](https://github.com/jroal/a2dpvolume/issues/201) (I hope).  I was not able to duplicate this issue but the crash reports told a decent story.  My fix should take care of it.
   * Modifications to the new notification reader system.  Still a work in progress though.
 
