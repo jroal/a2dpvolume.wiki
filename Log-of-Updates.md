@@ -9,6 +9,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 * Added more error and information logging
 * Fixed crash in service when added referrer
 * fixed issue in NotificationCatcher that can cause array index out of bounds.
+* Fixed crash when using silence notifications when connected where permission was denied. Now if permission is denied feature will simply not work.
 
 
 ## 2.12.12.1 (160) February 3, 2019 (beta)
