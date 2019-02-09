@@ -31,3 +31,6 @@ Note: You use either a package name or you set the action, data, and type fields
 * If you search the web you will find references to things like "Intent:ACTION_VIEW".  That actually needs to be spelled out in this app to its constant value of "android.intent.action.VIEW".  You can see the other intent constants here: [https://developer.android.com/reference/android/content/Intent.html](https://developer.android.com/reference/android/content/Intent.html)
 
 * Many intents may cause security exceptions now and cannot be used.  As time goes on, more permissions are required to do more things.
+
+Here is an example of an intent to open a website:
+![](http://jimroal.com/A2DPScreens/IntentExample.png)
