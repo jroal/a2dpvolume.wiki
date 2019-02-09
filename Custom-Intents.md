@@ -25,3 +25,9 @@ Note: You use either a package name or you set the action, data, and type fields
   * I found this on the web: http://zuggabecka.wordpress.com/a1-challenge-for-apps-2010/radio-fm4-%C2%A0appalarm/
 
   * Here is another app that does something similar: http://ig88.cwfk.net/?page_id=73
+
+## Tips
+
+* If you search the web you will find references to things like "Intent:ACTION_VIEW".  That actually needs to be spelled out in this app to its constant value of "android.intent.action.VIEW".  You can see the other intent constants here: [https://developer.android.com/reference/android/content/Intent.html](https://developer.android.com/reference/android/content/Intent.html)
+
+* Many intents may cause security exceptions now and cannot be used.  As time goes on, more permissions are required to do more things.
