@@ -46,4 +46,4 @@ Here is an example that will launch the default music player (Action = android.i
 ![](http://jimroal.com/A2DPScreens/MusicIntent.png)
 When you connect and it launches this intent you will see something like this:
 ![](http://jimroal.com/A2DPScreens/MusicPlayer.png)
-Here you can choose the default player so next time it will bypass this screen and just open the player.
+Here you can choose the default player by selecting "always" so next time it will bypass this screen and just open the player.
