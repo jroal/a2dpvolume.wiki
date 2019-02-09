@@ -44,3 +44,6 @@ Here is an example of an intent to open a website:
 
 Here is an example that will launch the default music player (Action = android.intent.action.MUSIC_PLAYER):
 ![](http://jimroal.com/A2DPScreens/MusicIntent.png)
+When you connect and it launches this intent you will see something like this:
+![](http://jimroal.com/A2DPScreens/MusicPlayer.png)
+Here you can choose the default player so next time it will bypass this screen and just open the player.
