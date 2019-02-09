@@ -41,3 +41,6 @@ In this example just enter the "http://almondmendoza.com/android-applications/" 
 
 Here is an example of an intent to open a website:
 ![](http://jimroal.com/A2DPScreens/IntentExample.png)
+
+Here is an example that will launch the default music player:
+![](http://jimroal.com/A2DPScreens/MusicIntent.png)
