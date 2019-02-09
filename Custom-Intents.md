@@ -1,8 +1,8 @@
-#How to create custom Intents for the auto-launch feature.
+# How to create custom Intents for the auto-launch feature.
 
 Note: Custom Android intents are cryptic and tricky to get set up correctly.  This is a feature for advanced Android users.  Be careful  as strange things can happen.  
 
-= What is an Intent? =
+## What is an Intent? 
 
 Click this link:
 http://developer.android.com/guide/topics/intents/intents-filters.html
@@ -18,9 +18,9 @@ Note:  This feature was leveraged from App Alarm Pro.  You can see documentation
 
 Note: You use either a package name or you set the action, data, and type fields but not both. If you use the "Custom Intent" makes you will not be setting the package.  If you use the "Choose App" you will be setting only the package.
 
-= Examples =
+## Examples 
 
-  * Type in a website address, complete with the protocol, in the Data field.  Leave the other fields blank.  Click the Test button. For instance, http://www.google.com will launch that website in the default browser. 
+  * Enter "android.intent.action.VIEW" in the Action field.  Type in a website address, complete with the protocol, in the Data field.  Leave the Type blank.  Click the Test button. For instance, http://www.google.com will launch that website in the default browser. 
 
   * I found this on the web: http://zuggabecka.wordpress.com/a1-challenge-for-apps-2010/radio-fm4-%C2%A0appalarm/
 
