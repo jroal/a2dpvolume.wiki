@@ -33,8 +33,10 @@ Note: You use either a package name or you set the action, data, and type fields
 * Many intents may cause security exceptions now and cannot be used.  As time goes on, more permissions are required to do more things.
 
 * The data field is read and parsed using Uri.parse(data field).  You will see references to this Uri.parse function for custom intents.  This custom intent feature will use the Uri.parse function for all text you enter in the data field.  Just enter the text that the example shows as the parameter (URL).  For instance, here is an example intent coded in Java.
+
 `Intent i = new Intent(Intent.ACTION_VIEW, 
        Uri.parse("http://almondmendoza.com/android-applications/"));`
+
 In this example just enter the "http://almondmendoza.com/android-applications/" part (no quotes) in the data field.
 
 Here is an example of an intent to open a website:
