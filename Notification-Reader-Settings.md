@@ -44,3 +44,11 @@ Select "Notification Access" from this menu.
 
 Check the box next to A2DP Volume to allow A2DP Volume to access the notifications which is required to enable reading them.
 ![](http://jimroal.com/A2DPScreens/NotSettings3.png)
+
+## Samsung double message issue
+
+For a long time I had complaints of messages being read twice on Samsung devices.  I finally found this article [https://us.community.samsung.com/t5/Galaxy-S8-Questions-and-Answers/Why-double-notifications/td-p/130639](https://us.community.samsung.com/t5/Galaxy-S8-Questions-and-Answers/Why-double-notifications/td-p/130639) explaining how to fix that.  
+
+> When I bought my phoneI I used Smart Switch to transfer my apps.  After doing so, I wanted to keep some of those apps in the Secure Folder so added them there.  This resulted in some apps appearing in the Secure Folder--their app icons had a lock in the lower right corner.  However there was still a copy of the app in the regular app folder. When this happens, the S8 acts as if these are different apps and when a message comes in on the app, it's posted twice--once from each app.  And it can also have two windows of the app open at the same time.
+
+THE SOLUTION is to go into the main app folder (not the Secure Folder) and uninstall the app.  You will be left with only one copy of the app in the Secure Folder.
