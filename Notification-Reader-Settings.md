@@ -15,7 +15,7 @@ Note: the SMS reader feature was removed in version 2.12.11 and up to comply wit
 
 Back out of the preferences with the Android back button so they take effect.  Now go to each device and check the "enable reading text messages?" checkbox.  In the device specific settings, "enable reading text messages" actually enables the reading of any messages. The app preferences defines what messages could be read and device specific settings allows them to be read or not.  
 
-![](http://jimroal.com/A2DPScreens/EditDevice1b.png)
+![](http://jimroal.com/A2DPScreens/EditDevice1.png)
 
 Do this for each device that you want to have messages read while connected.  Devices are listed in the main A2DP Volume screen. Bluetooth devices must first be paired and the "find devices" button in A2DP Volume run to list the devices.  Click a device name and select "edit" to configure settings for that device.
 
