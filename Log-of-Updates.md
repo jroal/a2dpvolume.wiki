@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
+## 2.12.12.3
+* Fixed "http://" replace with "URL" in message reader.
+
 ## 2.12.12.2 (161) February 8, 2019 (beta)
 * Made Android 9 and up default device settings to not set media volume on connect.  Users can still reconfigure this though.
 * Cleaned out old unused code, remove context in function calls, ensured context was consistent. Removed all the old Pandora integration.
