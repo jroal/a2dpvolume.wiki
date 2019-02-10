@@ -1,4 +1,4 @@
-Starting in version 2.12.2 the old accessibility method for reading notifications was replaced with the new notification listener service introduced in Android 4.3  This service works differently than the old accessibility service.
+# Setting up the notification reader
 
 Once you install A2DP Volume, go to your Android settings.  Select [sound & notification] -> [notification access].  Then find A2DP Volume in the list of apps.  It may be the only one listed.  Check the box next to A2DP Volume.  Accept the dialog box that pops up.  Now you should be set.  Of course you also need to enable reading notification messages in the preferences of A2DP Volume, and again enable reading text messages in each device in A2DP Volume.  
 
@@ -45,6 +45,8 @@ Select "Notification Access" from this menu.
 Check the box next to A2DP Volume to allow A2DP Volume to access the notifications which is required to enable reading them.
 ![](http://jimroal.com/A2DPScreens/NotSettings3.png)
 
+# Tips
+
 ## Samsung double message issue
 
 For a long time I had complaints of messages being read twice on Samsung devices.  I finally found this article [https://us.community.samsung.com/t5/Galaxy-S8-Questions-and-Answers/Why-double-notifications/td-p/130639](https://us.community.samsung.com/t5/Galaxy-S8-Questions-and-Answers/Why-double-notifications/td-p/130639) explaining how to fix that.  
@@ -52,3 +54,7 @@ For a long time I had complaints of messages being read twice on Samsung devices
 > When I bought my phoneI I used Smart Switch to transfer my apps.  After doing so, I wanted to keep some of those apps in the Secure Folder so added them there.  This resulted in some apps appearing in the Secure Folder--their app icons had a lock in the lower right corner.  However there was still a copy of the app in the regular app folder. When this happens, the S8 acts as if these are different apps and when a message comes in on the app, it's posted twice--once from each app.  And it can also have two windows of the app open at the same time.
 
 > THE SOLUTION is to go into the main app folder (not the Secure Folder) and uninstall the app.  You will be left with only one copy of the app in the Secure Folder.
+
+## Older versions
+
+Starting in version 2.12.2 the old accessibility method for reading notifications was replaced with the new notification listener service introduced in Android 4.3  This service works differently than the old accessibility service.
