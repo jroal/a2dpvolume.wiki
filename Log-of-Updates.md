@@ -2,7 +2,9 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.12.12.3
+## 2.12.12.4 (163)
+
+## 2.12.12.3 (162) February 10, 2019 (beta)
 * Fixed "http://" replace with "URL" in message reader.
 * added 1 more check to un-pause music after it is read on voice call stream. Works now for Spotify and Play Music.  
 
