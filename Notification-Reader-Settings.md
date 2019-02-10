@@ -9,7 +9,7 @@ Notification have become more complex.  Apps have significant flexibility on how
 ## Set up A2DP Volume and devices 
 After you install A2DP volume and get all your devices set up, make sure you enable "Enable reading notification messages" in the preferences menu of A2DP Volume.  
 
-![](http://jimroal.com/A2DPScreens/preferences2b.png)
+![](http://jimroal.com/A2DPScreens/Prefs2.png)
 
 Note: the SMS reader feature was removed in version 2.12.11 and up to comply with Play Store policies.  If you want to hear SMS (text) messages you will need to add your default SMS app to the notification reader list.
 
