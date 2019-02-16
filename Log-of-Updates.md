@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.12.12.4 (163)
+## 2.12.12.4 (163) February 16, 2019 (beta)
 * Fixes for starting the service on API 26 and up.  Now uses startForegroundService and calls updateNot to prevent ANRs. 
 * Fixed crash when returning from preferences.
 
