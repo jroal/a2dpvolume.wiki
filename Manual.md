@@ -188,9 +188,8 @@ The location widget can be used as a shortcut to view the last stored location. 
 There is a connect widget which lets you place a shortcut on the desktop to connect and disconnect a Bluetooth device. When the widget has a white Bluetooth symbol it means the Bluetooth device is not currently connected.  When the device is connected, this Bluetooth symbol turns red.
 
 This widget was added in version 2.12.12.5.
-
-[NOTE] 
-This connect widget replaces the separate app called A2DP Connect and link:https://github.com/jroal/a2dp-connect2[A2DP Connect2] which were available on the Play Store.  This widget has now been integrated into A2DP Volume.
+ 
+This connect widget replaces the separate app called A2DP Connect and link[A2DP Connect2](https://github.com/jroal/a2dp-connect2) which were available on the Play Store.  This widget has now been integrated into A2DP Volume.
 
 ## Caveats
 
