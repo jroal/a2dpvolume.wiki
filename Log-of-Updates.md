@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
+## 2.13.0.0 (165)
+* Fixed widget labels so it shows up in the Android widget configuration screen with a more useful description.
+
 ## 2.12.12.5 (164) June 16, 2019 (beta)
 * Added feature for A2DP Connect2 to use service to monitor Bluetooth connection state and call the update feature in A2DP Connect2 when devices connect/disconnect or Bluetooth state is changed.  This will keep the icon correct to reflect the actual state even if the state is changes outside of A2DP Connect2.  This functionality was tested with A2DP Connect2 version 2.03.
 * Now I am planning to eliminate A2DP Connect2 and just integrate the connect widget into A2DP Volume.  I completed basic integration and got the widget working.
