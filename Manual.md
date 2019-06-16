@@ -185,7 +185,7 @@ The location widget can be used as a shortcut to view the last stored location. 
 
 ### Connect Widget
 
-There is a connect widget which lets you place a shortcut on the desktop to connect and disconnect a Bluetooth device. When the widget has a white Bluetooth symbol it means the Bluetooth device is not currently connected.  When the device is connected, this Bluetooth symbol turns red.
+There is a connect widget which lets you place a shortcut on the desktop to connect and disconnect a Bluetooth device. When the widget has a white Bluetooth symbol it means the Bluetooth device is not currently connected.  When the device is connected, this Bluetooth symbol turns red. In order for the icon changing feature to work, the Bluetooth device associated with each widget instance on your desktop must be in the list of devices in A2DP Volume. Open the A2DP Volume app and click the "load devices" button. 
 
 This widget was added in version 2.12.12.5.
  
