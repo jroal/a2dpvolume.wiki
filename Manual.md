@@ -173,7 +173,7 @@ Android manages it's memory by closing applications that are not currently being
 
 This app contains 2 types of widgets: a location widget; and a connect widget.  The location widget is on the left and shows an image of a car.  The connect widget is on the right.
 
-![](http://jimroal.com/A2DPScreens/Widge.png)
+![](http://jimroal.com/A2DPScreens/Widgets.png)
 
 ### Location Widget
 
