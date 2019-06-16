@@ -169,14 +169,25 @@ The service is the part of the program that runs in the background and responds 
 
 Android manages it's memory by closing applications that are not currently being viewed by the user. This can kill the service too. If you see a notification that the service has started when you did not just start the service, this is what happened. In order to prevent this, select the "Notify in Foreground". This will place an icon on the status bar which makes the service act as an active task. This prevents the other processes from stopping it in most cases. It is still possible in extreme cases that the service could get stopped. By default this is disabled in the preferences.
 
+## Widgets
 
-## Widget
+This app contains 2 types of widgets: a location widget; and a connect widget.  The location widget is on the left and shows an image of a car.  The connect widget is on the right.
 
-The widget can be used as a shortcut to view the last stored location. In order to place the widget on the home screen, do the following:
+![](http://jimroal.com/A2DPScreens/Widgets.png)
+
+### Location Widget
+
+The location widget can be used as a shortcut to view the last stored location. In order to place the widget on the home screen, do the following:
 
 *    Find a blank place on a home screen (can be any of the home screens) and long press.
 *    A list of widgets is displayed. On some devices you may have a few categories of widgets. Select "Android Widgets" if you have more that one.
 *    Select "A2DP Volume" widget. The widget will now be placed where you long pressed. 
+
+### Connect Widget
+
+There is a connect widget which lets you place a shortcut on the desktop to connect and disconnect a Bluetooth device. When the widget has a white Bluetooth symbol it means the Bluetooth device is not currently connected.  When the device is connected, this Bluetooth symbol turns red.
+
+NOTE: This connect widget replaces the separate app called A2DP Connect and link:https://github.com/jroal/a2dp-connect2[A2DP Connect2] which were available on the Play Store.  This widget has now been integrated into A2DP Volume.
 
 ## Caveats
 
