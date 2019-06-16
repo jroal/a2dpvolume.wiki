@@ -4,6 +4,7 @@ For more details about the changes, see the change list [https://github.com/jroa
 
 ## 2.12.12.5 (164)
 * Added feature for A2DP Connect2 to use service to monitor Bluetooth connection state and call the update feature in A2DP Connect2 when devices connect/disconnect or Bluetooth state is changed.  This will keep the icon correct to reflect the actual state even if the state is changes outside of A2DP Connect2.  This functionality was tested with A2DP Connect2 version 2.03.
+* Now I am planning to eliminate A2DP Connect2 and just integrate the connect widget into A2DP Volume.  I completed basic integration and got the widget working.
 
 ## 2.12.12.4 (163) February 16, 2019 (beta)
 * Fixes for starting the service on API 26 and up.  Now uses startForegroundService and calls updateNot to prevent ANRs. 
