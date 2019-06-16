@@ -189,7 +189,7 @@ There is a connect widget which lets you place a shortcut on the desktop to conn
 
 This widget was added in version 2.12.12.5.
  
-This connect widget replaces the separate app called A2DP Connect and link[A2DP Connect2](https://github.com/jroal/a2dp-connect2) which were available on the Play Store.  This widget has now been integrated into A2DP Volume.
+This connect widget replaces the separate app called A2DP Connect and [A2DP Connect2](https://github.com/jroal/a2dp-connect2) which were available on the Play Store.  This widget has now been integrated into A2DP Volume.
 
 ## Caveats
 
