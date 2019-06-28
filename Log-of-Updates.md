@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
+## 2.13.0.1 (166) June 28, 2019
+* Added translations.  Note: French was added using Google Translate (may have questionable accuracy).
+
 ## 2.13.0.0 (165)
 * Fixed widget labels so it shows up in the Android widget configuration screen with a more useful description.
 
