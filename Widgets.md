@@ -18,6 +18,10 @@ The connect widget is used as a simple Bluetooth device connect/disconnect toggl
 
 Now simply click the Bluetooth device that you want this instance of the widget to connect/disconnect.  Note: Bluetooth must be ON, Bluetooth devices must be paired using Android settings, and loaded in A2DP Volume prior to placing on homescreen.
 
+Once you have an instance of the widget on your homescreen, you can simply short press it to toggle the Bluetooth connection. The icon will turn red when the device connects, and white when it disconnects.
+
+Note: If your Bluetooth device connects automatically at boot, before A2DP Volume starts, the widget state will not turn red.  The widget will still work correctly and all subsequent connects/disconnects will change the icon color correctly.
+
 ## Stored Location Widget
 
 This widget is a convenient shortcut to the last stored location (the device that disconnected more recently, if configured to store the location).
