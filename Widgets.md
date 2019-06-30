@@ -16,7 +16,7 @@ Tip: Some apps come with widgets. Touch and hold the app. Then tap Widgets.
 The connect widget is used as a simple Bluetooth device connect/disconnect toggle.  You can place as many as you like on your homescreen, such as one for each Bluetooth device you want to have a simple connect/disconnect toggle for. When you place a connect widget on the homescreen a configuration window will appear. Start by pairing all your Bluetooth devices using Android settings.  Make sure Bluetooth is ON in settings.  Open A2DP Volume and click the "find devices" button at the top.  Now you can place an instance of the widget.
 ![](http://jimroal.com/A2DPScreens/WidgetConfigure.png) 
 
-Now simply click the Bluetooth device that you want this instance of the widget to connect/disconnect.  Note: Bluetooth must be ON, Bluetooth devices must be paired using Android settings, and loaded in A2DP Volume prior to placing on homescreen.
+Note: Bluetooth must be ON, Bluetooth devices must be paired using Android settings, and loaded in A2DP Volume prior to placing on homescreen.
 
 Once you have an instance of the widget on your homescreen, you can simply short press it to toggle the Bluetooth connection. The icon will turn red when the device connects, and white when it disconnects.
 
