@@ -1,0 +1,21 @@
+The A2DP Volume app contains 2 widgets, the connect widget and the stored location widget.  
+![](http://jimroal.com/A2DPScreens/Widgets2.png)
+
+## Add a Widget
+If you are not familiar with Android widgets, please see your devices owners manual.  Here are some general instructions:
+
+1. On a Home screen, touch and hold an empty space until icons pop up at the bottom.
+2. Tap Widgets. ![](http://jimroal.com/A2DPScreens/WidgetFind.png)
+3. Touch and hold the widget you want. You’ll see images of your Home screens. ![](http://jimroal.com/A2DPScreens/WidgetList.png)
+4. Slide the widget to where you want it on your home screen. Lift your finger and the widget will be placed on the homescreen.
+
+Tip: Some apps come with widgets. Touch and hold the app. Then tap Widgets.
+
+## Connect Widget
+
+The connect widget is used as a simple Bluetooth device connect/disconnect toggle.  You can place as many as you like on your homescreen, such as one for each Bluetooth device you want to have a simple connect/disconnect toggle for. When you place a connect widget on the homescreen a configuration window will appear. ![](http://jimroal.com/A2DPScreens/WidgetConfigure.png) 
+
+## Stored Location Widget
+
+This widget is a convenient shortcut to the last stored location (the device that disconnected more recently, if configured to store the location).
+
