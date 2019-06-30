@@ -22,6 +22,7 @@ Once you have an instance of the widget on your homescreen, you can simply short
 
 Note: If your Bluetooth device connects automatically at boot, before A2DP Volume starts, the widget state will not turn red.  The widget will still work correctly and all subsequent connects/disconnects will change the icon color correctly.
 
+![](http://jimroal.com/A2DPScreens/Widgets.mp4) 
 ## Stored Location Widget
 
 This widget is a convenient shortcut to the last stored location (the device that disconnected more recently, if configured to store the location).
