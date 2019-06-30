@@ -15,6 +15,8 @@ Tip: Some apps come with widgets. Touch and hold the app. Then tap Widgets.
 
 The connect widget is used as a simple Bluetooth device connect/disconnect toggle.  You can place as many as you like on your homescreen, such as one for each Bluetooth device you want to have a simple connect/disconnect toggle for. When you place a connect widget on the homescreen a configuration window will appear. ![](http://jimroal.com/A2DPScreens/WidgetConfigure.png) 
 
+Now simply click the Bluetooth device that you want this instance of the widget to connect/disconnect.  Note: Bluetooth must be ON, Bluetooth devices must be paired using Android settings, and loaded in A2DP Volume prior to placing on homescreen.
+
 ## Stored Location Widget
 
 This widget is a convenient shortcut to the last stored location (the device that disconnected more recently, if configured to store the location).
