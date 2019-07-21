@@ -4,6 +4,8 @@ For more details about the changes, see the change list [https://github.com/jroa
 
 ## 2.13.0.2 (167)
 * Added permission check to location storage for passive location listeners.
+* Added check for widget updates to prevent null pointers if devices list was missing a widget instance.
+* Added try/catch to clearing a notification if it was already cleared.
 
 ## 2.13.0.1 (166) June 28, 2019
 * Added translations.  Note: French was added using Google Translate (may have questionable accuracy).
