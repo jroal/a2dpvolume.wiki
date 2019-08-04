@@ -2,7 +2,7 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
-## 2.13.0.2 (167)
+## 2.13.0.2 (167) August 4, 2019
 * Added permission check to location storage for passive location listeners.
 * Added check for widget updates to prevent null pointers if devices list was missing a widget instance.
 * Added try/catch to clearing a notification if it was already cleared.
