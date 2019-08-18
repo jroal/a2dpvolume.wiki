@@ -2,6 +2,9 @@
 
 For more details about the changes, see the change list [https://github.com/jroal/a2dpvolume/commits/master](https://github.com/jroal/a2dpvolume/commits/master)
 
+## 2.13.0.4 (169) August 18, 2019
+* Added notification update after attempting to connect using the connect widget but failing to connect (such as device is OFF or out of range).
+
 ## 2.13.0.3 (168) August 8, 2019
 * fixed bug preventing connect icons from changing state.
 
