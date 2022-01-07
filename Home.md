@@ -1,6 +1,6 @@
 # Welcome to the A2DPVolume Wiki!
 
-Active development on this apps has stopped.  Since Android 9, the need for the original volume adjustment is no longer needed.  Some people still find other features of the app useful so I have not removed it from the Play Store but I do not plan any further development on this app.  It is open source so feel free to clone/fork and modify if you want.  
+Active development on this app has stopped.  Since Android 9, the need for the original volume adjustment is no longer needed.  Some people still find other features of the app useful so I have not removed it from the Play Store but I do not plan any further development on this app.  It is open source so feel free to clone/fork and modify if you want.  
 
 Get started here: https://github.com/jroal/a2dpvolume/wiki/Quick-Start-Guide
 
